@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:46:38Z",
+  "generated_at": "2026-11-29T18:14:28Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -18,7 +18,7 @@
     {
       "check": "epa_echo",
       "ok": false,
-      "error": "The read operation timed out",
+      "error": "HTTP Error 429: Too Many Requests",
       "flagged": 0
     },
     {
@@ -30,7 +30,7 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 4,
+      "rows_scanned": 19,
       "flagged": 0
     },
     {

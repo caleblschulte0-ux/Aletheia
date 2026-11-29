@@ -1,12 +1,12 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-11-29T07:46:38Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-11-29T18:14:28Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
-- source `epa_echo`: FAILED: The read operation timed out
+- source `epa_echo`: FAILED: HTTP Error 429: Too Many Requests
 - source `cms_care_compare_nh`: FAILED: HTTP Error 403: Forbidden
-- source `sky_watch`: ok, scanned 4 rows, 0 flagged
+- source `sky_watch`: ok, scanned 19 rows, 0 flagged
 - source `sf_food_safety`: ok, scanned 427 rows, 4 flagged
 
 ## 1. Welch, David  (cms_partd_opioids)
