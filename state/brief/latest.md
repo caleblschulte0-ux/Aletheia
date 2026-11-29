@@ -1,4 +1,4 @@
-# ☀️ Fleet brief — 2026-11-28
+# ☀️ Fleet brief — 2026-11-29
 
 **1 fault(s) need eyes:** `Shorts-pipeline`
 
@@ -12,18 +12,18 @@ Schwab trader: review and merge pull request #16, watchdog: name which of the tw
 - **Waiting:** 24 stopped on a question only you can answer; 8 wait for your own OK (part-time, contract or judged by her own model); 22 failed to send.
 
 ## Projects
-- **Barkly** — 0/8 steps · last moved 65 days ago · Thea next: Get Barkly CI green on the project branch: its 'Production dependency audit' step fails on every push · yours next: Turn on GitHub Pages for Money_Machine (Settings, Pages, Source: GitHub Actions) so the playtest link goes live · 1 open builder pull request
-- **Holdco platform** — 0/5 steps · last moved 114 days ago · Thea next: Bring the platform up to date and confirm pnpm test, typecheck and build still pass (last verified 2026-08-06) · yours next: Pick the one offer to test first and write it as one sentence in docs/NEXT_OFFER.md on the holdco branch (or tell any Claude session to) · 1 open builder pull request
+- **Barkly** — 0/8 steps · last moved 66 days ago · Thea next: Get Barkly CI green on the project branch: its 'Production dependency audit' step fails on every push · yours next: Turn on GitHub Pages for Money_Machine (Settings, Pages, Source: GitHub Actions) so the playtest link goes live · 1 open builder pull request
+- **Holdco platform** — 0/5 steps · last moved 115 days ago · Thea next: Bring the platform up to date and confirm pnpm test, typecheck and build still pass (last verified 2026-08-06) · yours next: Pick the one offer to test first and write it as one sentence in docs/NEXT_OFFER.md on the holdco branch (or tell any Claude session to) · 1 open builder pull request
 - **Instagram Auto Post Setup** — 0/4 steps · moved today · yours next: Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business.
-- **Open Range demo films** — 0/4 steps · last moved 65 days ago · Thea next: Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open · 1 open builder pull request
-- **Schwab trader** — 0/5 steps · no real work in at least 22 days (only machine commits) · Thea next: Make the watchdog say which of the two likely causes a stall is (no trigger runs at all, or runs that fail) so the next stall names itself · yours next: Answer the sell approval waiting since June 26 (schwab-trader issue #5): comment approve, hold, or close it · 1 open builder pull request
+- **Open Range demo films** — 0/4 steps · last moved 66 days ago · Thea next: Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open · 1 open builder pull request
+- **Schwab trader** — 0/5 steps · no real work in at least 23 days (only machine commits) · Thea next: Make the watchdog say which of the two likely causes a stall is (no trigger runs at all, or runs that fail) so the next stall names itself · yours next: Answer the sell approval waiting since June 26 (schwab-trader issue #5): comment approve, hold, or close it · 1 open builder pull request
 
 ## Aletheia — OPERATIONAL
-- last commit `733caf3549dc`: investigate: 2026-11-27T23:37Z
+- last commit `941c2621d523`: investigate: 2026-11-28T23:49Z
 
 ## Shorts-pipeline — FAULT
-- trending posted 591 · explainer posted 424 · third posted 1,603 · curiosity posted 1
-- last commit `919647762233`: claim: mailbox verdicts 2026-11-28T07:47Z [skip ci]
+- trending posted 596 · explainer posted 424 · third posted 1,621 · curiosity posted 1
+- last commit `af703227f478`: claim: mailbox verdicts 2026-11-29T07:04Z [skip ci]
 
 ## schwab-trader — OPERATIONAL
 - last commit `a401d7684654`: analyst: weekly review [skip ci]
@@ -48,4 +48,4 @@ Schwab trader: review and merge pull request #16, watchdog: name which of the tw
 Rule with `python -m aletheia.suggestions list --state new`.
 
 ---
-pulse `2026-11-28T07:57:54Z` · registry rev 7 · composed by `aletheia.brief`
+pulse `2026-11-29T07:38:06Z` · registry rev 7 · composed by `aletheia.brief`
