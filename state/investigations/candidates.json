@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:57:40Z",
+  "generated_at": "2026-12-02T03:13:19Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,13 +30,13 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 5,
+      "rows_scanned": 11,
       "flagged": 0
     },
     {
       "check": "sf_food_safety",
       "ok": true,
-      "rows_scanned": 427,
+      "rows_scanned": 435,
       "flagged": 4
     }
   ],
@@ -907,6 +907,37 @@
     {
       "check": "sf_food_safety",
       "kind": "anomaly",
+      "subject": "KPOT",
+      "summary": "KPOT (2814 S LOUISE AVE): 9 critical food-safety violations across 2 inspections, including 'CROSS CONTAMINATION' cited 5x -- a recurring, uncorrected hazard",
+      "evidence": {
+        "site_no": 5092,
+        "address": "2814 S LOUISE AVE",
+        "site_type": "Food Facility",
+        "critical_violations": 9,
+        "inspections": 2,
+        "recent_scores": [
+          84.0,
+          89.0
+        ],
+        "recurring_critical_codes": [
+          {
+            "code": "8",
+            "times": 5
+          },
+          {
+            "code": "37",
+            "times": 3
+          }
+        ],
+        "worst_hazard": "CROSS CONTAMINATION"
+      },
+      "source": "Sioux Falls food inspection violations (city ArcGIS)",
+      "why_him": "a licensed food establishment's public inspection record; the business is the target, records-based, never an individual",
+      "next_record": "whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it"
+    },
+    {
+      "check": "sf_food_safety",
+      "kind": "anomaly",
       "subject": "PLAZA AZTECA",
       "summary": "PLAZA AZTECA (3500 W 69TH ST): 9 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 4x -- a recurring, uncorrected hazard",
       "evidence": {
@@ -941,41 +972,6 @@
     {
       "check": "sf_food_safety",
       "kind": "anomaly",
-      "subject": "CARNAVAL BRAZILIAN STEAKHOUSE",
-      "summary": "CARNAVAL BRAZILIAN STEAKHOUSE (2401 S CAROLYN AVE): 7 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 3x -- a recurring, uncorrected hazard",
-      "evidence": {
-        "site_no": 5216,
-        "address": "2401 S CAROLYN AVE",
-        "site_type": "Food Facility",
-        "critical_violations": 7,
-        "inspections": 2,
-        "recent_scores": [
-          88.0,
-          87.0
-        ],
-        "recurring_critical_codes": [
-          {
-            "code": "37",
-            "times": 3
-          },
-          {
-            "code": "15",
-            "times": 2
-          },
-          {
-            "code": "8",
-            "times": 2
-          }
-        ],
-        "worst_hazard": "HANDWASHING LAVATORIES AND SUPPLIES"
-      },
-      "source": "Sioux Falls food inspection violations (city ArcGIS)",
-      "why_him": "a licensed food establishment's public inspection record; the business is the target, records-based, never an individual",
-      "next_record": "whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it"
-    },
-    {
-      "check": "sf_food_safety",
-      "kind": "anomaly",
       "subject": "FUJI SUSHI & HIBACHI",
       "summary": "FUJI SUSHI & HIBACHI (2801 W 41ST ST): 7 critical food-safety violations across 2 inspections, including 'CROSS CONTAMINATION' cited 3x -- a recurring, uncorrected hazard",
       "evidence": {
@@ -985,17 +981,13 @@
         "critical_violations": 7,
         "inspections": 2,
         "recent_scores": [
-          80.0,
-          82.0
+          82.0,
+          80.0
         ],
         "recurring_critical_codes": [
           {
             "code": "8",
             "times": 3
-          },
-          {
-            "code": "15",
-            "times": 2
           }
         ],
         "worst_hazard": "CROSS CONTAMINATION"
