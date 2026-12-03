@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:13:19Z",
+  "generated_at": "2026-12-03T02:48:46Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -31,7 +31,7 @@
       "check": "sky_watch",
       "ok": true,
       "rows_scanned": 11,
-      "flagged": 0
+      "flagged": 1
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 45,
+  "candidate_count": 46,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -903,6 +903,29 @@
       "source": "EPA ECHO (enforcement & compliance)",
       "why_him": "a facility's public environmental-compliance record; target the BUSINESS, records-based",
       "next_record": "what it emits/discharges and who lives nearby; is the violation uncovered locally; a repeat pattern vs one-off"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "context",
+      "subject": "N70020",
+      "summary": "N70020 (A319), owner UMB BANK NA TRUSTEE: non-scheduled aircraft on the ground at FSD (0nm)",
+      "evidence": {
+        "tail": "N70020",
+        "type": "A319",
+        "callsign": "",
+        "owner_operator": "UMB BANK NA TRUSTEE",
+        "squawk": "0516",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": true,
+        "altitude_ft": null,
+        "distance_from_fsd_nm": 0.4,
+        "times_seen": 1,
+        "first_seen": "2026-12-03"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
     },
     {
       "check": "sf_food_safety",
