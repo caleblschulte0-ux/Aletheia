@@ -27,6 +27,13 @@
     "owner_operator": "",
     "type": "BE20"
   },
+  "C-FNDF": {
+    "count": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "owner_operator": "Kal Aviation Group Inc.",
+    "type": "C560"
+  },
   "DCM2113": {
     "count": 1,
     "first_seen": "2026-11-08",
@@ -229,6 +236,13 @@
     "last_seen": "2026-11-25",
     "owner_operator": "HOFFJETPROP LLC",
     "type": "EVOT"
+  },
+  "N441BK": {
+    "count": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "owner_operator": "BEK CONSULTING LLC",
+    "type": "C441"
   },
   "N508FR": {
     "count": 1,
