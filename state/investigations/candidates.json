@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:03:15Z",
+  "generated_at": "2026-12-07T00:28:18Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 23,
-      "flagged": 2
+      "rows_scanned": 19,
+      "flagged": 1
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 47,
+  "candidate_count": 46,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -907,44 +907,21 @@
     {
       "check": "sky_watch",
       "kind": "context",
-      "subject": "C-FNDF",
-      "summary": "C-FNDF (C560), owner Kal Aviation Group Inc.: foreign-registered non-scheduled aircraft 4400ft near FSD (2nm)",
+      "subject": "N486CA",
+      "summary": "N486CA (C182), owner CIVIL AIR PATROL: non-scheduled aircraft 3275ft near FSD (10nm)",
       "evidence": {
-        "tail": "C-FNDF",
-        "type": "C560",
-        "callsign": "CFNDF",
-        "owner_operator": "Kal Aviation Group Inc.",
-        "squawk": "3620",
-        "military": false,
-        "foreign_registration": true,
-        "on_ground": false,
-        "altitude_ft": 4400.0,
-        "distance_from_fsd_nm": 2.4,
-        "times_seen": 1,
-        "first_seen": "2026-12-06"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "context",
-      "subject": "N441BK",
-      "summary": "N441BK (C441), owner BEK CONSULTING LLC: non-scheduled aircraft on the ground at FSD (1nm)",
-      "evidence": {
-        "tail": "N441BK",
-        "type": "C441",
-        "callsign": "N441BK",
-        "owner_operator": "BEK CONSULTING LLC",
-        "squawk": "",
+        "tail": "N486CA",
+        "type": "C182",
+        "callsign": "CAP4086",
+        "owner_operator": "CIVIL AIR PATROL",
+        "squawk": "0167",
         "military": false,
         "foreign_registration": false,
-        "on_ground": true,
-        "altitude_ft": null,
-        "distance_from_fsd_nm": 0.5,
+        "on_ground": false,
+        "altitude_ft": 3275.0,
+        "distance_from_fsd_nm": 9.7,
         "times_seen": 1,
-        "first_seen": "2026-12-06"
+        "first_seen": "2026-12-07"
       },
       "source": "ADS-B (adsb.fi) + FAA registry",
       "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
