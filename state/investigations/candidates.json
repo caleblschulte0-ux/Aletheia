@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:43:47Z",
+  "generated_at": "2026-12-07T23:06:10Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 1,
-      "flagged": 0
+      "rows_scanned": 33,
+      "flagged": 2
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 45,
+  "candidate_count": 47,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -903,6 +903,52 @@
       "source": "EPA ECHO (enforcement & compliance)",
       "why_him": "a facility's public environmental-compliance record; target the BUSINESS, records-based",
       "next_record": "what it emits/discharges and who lives nearby; is the violation uncovered locally; a repeat pattern vs one-off"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "anomaly",
+      "subject": "N5437F",
+      "summary": "N5437F (P28A), owner LEGACY AVIATION LLC: non-scheduled aircraft 1575ft near FSD (8nm) -- seen 4 times (repeat; first 2026-11-19)",
+      "evidence": {
+        "tail": "N5437F",
+        "type": "P28A",
+        "callsign": "N5437F",
+        "owner_operator": "LEGACY AVIATION LLC",
+        "squawk": "1200",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 1575.0,
+        "distance_from_fsd_nm": 7.7,
+        "times_seen": 4,
+        "first_seen": "2026-11-19"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "anomaly",
+      "subject": "N8621E",
+      "summary": "N8621E (P28A), owner UPDRAFT LEASING LLC: non-scheduled aircraft 1925ft near FSD (7nm) -- seen 2 times (repeat; first 2026-11-11)",
+      "evidence": {
+        "tail": "N8621E",
+        "type": "P28A",
+        "callsign": "N8621E",
+        "owner_operator": "UPDRAFT LEASING LLC",
+        "squawk": "1200",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 1925.0,
+        "distance_from_fsd_nm": 6.8,
+        "times_seen": 2,
+        "first_seen": "2026-11-11"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
     },
     {
       "check": "sf_food_safety",
