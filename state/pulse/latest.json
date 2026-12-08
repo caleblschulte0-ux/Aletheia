@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:13:41Z",
+  "generated_at": "2026-12-08T18:41:15Z",
   "fleet_revision": 7,
   "owner": "caleblschulte0-ux",
   "source": "GitHubSource",
@@ -10,6 +10,16 @@
       "status": "active",
       "summary": "The fleet's single pane of truth: registry, pulse collector, interface, ChatGPT suggestion inbox.",
       "commits": [
+        {
+          "sha": "79174d8e434f",
+          "date": "2026-12-08T11:08:47Z",
+          "message": "investigate: 2026-12-08T11:08Z"
+        },
+        {
+          "sha": "b9fd75d57aea",
+          "date": "2026-12-08T02:14:12Z",
+          "message": "pulse: 2026-12-08T02:14Z"
+        },
         {
           "sha": "a2a9be14b5ba",
           "date": "2026-12-08T00:14:27Z",
@@ -24,30 +34,20 @@
           "sha": "0ac6cb8103f6",
           "date": "2026-12-07T08:43:47Z",
           "message": "investigate: 2026-12-07T08:43Z"
-        },
-        {
-          "sha": "2f9f16b12fae",
-          "date": "2026-12-07T08:27:57Z",
-          "message": "pulse: 2026-12-07T08:27Z"
-        },
-        {
-          "sha": "82c1d07e9f52",
-          "date": "2026-12-07T00:28:18Z",
-          "message": "investigate: 2026-12-07T00:28Z"
         }
       ],
       "commit": {
-        "sha": "a2a9be14b5ba",
-        "date": "2026-12-08T00:14:27Z",
-        "message": "brief: 2026-12-08"
+        "sha": "79174d8e434f",
+        "date": "2026-12-08T11:08:47Z",
+        "message": "investigate: 2026-12-08T11:08Z"
       },
       "vitals": [],
       "workflows": {
         "pulse.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-07T08:28:01Z",
-          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/47780528460"
+          "updated_at": "2026-12-08T02:14:16Z",
+          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/47969059832"
         },
         "ci.yml": {
           "status": "completed",
@@ -59,7 +59,7 @@
       "state_files": {
         "state/pulse/latest.json": {
           "exists": true,
-          "bytes": 20824
+          "bytes": 20777
         }
       },
       "health": "green"
@@ -71,40 +71,40 @@
       "summary": "Multi-channel automated YouTube pipeline (trending, explainer, curiosity, third) with Claude brains, a fail-closed showrunner gate, and a daily ChatGPT media/authoring exchange.",
       "commits": [
         {
-          "sha": "a98c902a5706",
-          "date": "2026-12-08T01:56:35Z",
-          "message": "watchdog: chatgpt task verdicts 20261208 [skip ci]"
+          "sha": "806c03987b3b",
+          "date": "2026-12-08T17:01:06Z",
+          "message": "claim: mailbox verdicts 2026-12-08T17:01Z [skip ci]"
         },
         {
-          "sha": "113bbcb9651e",
-          "date": "2026-12-08T01:47:38Z",
-          "message": "sports: 2026-12-08 posted log + verdicts [skip ci]"
-        },
-        {
-          "sha": "ea1aca2d8abe",
-          "date": "2026-12-08T01:33:45Z",
+          "sha": "f1ad8d760dfb",
+          "date": "2026-12-08T16:42:26Z",
           "message": "third: analytics [skip ci]"
         },
         {
-          "sha": "32b17bad6198",
-          "date": "2026-12-08T01:33:39Z",
+          "sha": "8e96b680a71d",
+          "date": "2026-12-08T16:42:17Z",
           "message": "third: update posted log + analytics [skip ci]"
         },
         {
-          "sha": "479fe3b76a27",
-          "date": "2026-12-08T01:33:30Z",
-          "message": "third: checkpoint posted log (claim upload slot) [skip ci]"
+          "sha": "24dea5656e90",
+          "date": "2026-12-08T16:36:31Z",
+          "message": "doctor: evidence pack + backlog 2026-12-08 [skip ci]"
+        },
+        {
+          "sha": "3d34c78f5337",
+          "date": "2026-12-08T16:20:23Z",
+          "message": "sports: 2026-12-08 posted log + verdicts [skip ci]"
         }
       ],
       "commit": {
-        "sha": "a98c902a5706",
-        "date": "2026-12-08T01:56:35Z",
-        "message": "watchdog: chatgpt task verdicts 20261208 [skip ci]"
+        "sha": "806c03987b3b",
+        "date": "2026-12-08T17:01:06Z",
+        "message": "claim: mailbox verdicts 2026-12-08T17:01Z [skip ci]"
       },
       "vitals": [
         {
           "label": "trending posted",
-          "value": 644
+          "value": 650
         },
         {
           "label": "explainer posted",
@@ -123,57 +123,57 @@
         "daily.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-07T13:37:06Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/47819184993"
+          "updated_at": "2026-12-08T12:25:03Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/48058563453"
         },
         "exchange_phase_a.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-08T01:25:35Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/47962403012"
+          "updated_at": "2026-12-08T17:01:47Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/48113137748"
         },
         "exchange_phase_b.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-07T14:46:21Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/47845817472"
+          "updated_at": "2026-12-08T15:41:20Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/48096567397"
         },
         "story_forge.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-07T17:46:27Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/47882729287"
+          "updated_at": "2026-12-08T05:55:12Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/47996393539"
         },
         "third.yml": {
           "status": "completed",
           "conclusion": "failure",
-          "updated_at": "2026-12-08T01:33:50Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/47953740023",
+          "updated_at": "2026-12-08T16:42:31Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/48096608021",
           "said": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830, actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-py"
         },
         "explainer.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-07T17:31:19Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/47879713145"
+          "updated_at": "2026-12-08T15:41:27Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/48096572442"
         },
         "retro.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-07T08:20:03Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/47779345446"
+          "updated_at": "2026-12-08T11:09:13Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/48045011858"
         },
         "doctor.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-07T16:54:23Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/47872127341"
+          "updated_at": "2026-12-08T16:36:36Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/48108004506"
         }
       },
       "state_files": {
         "state/posted_log.json": {
           "exists": true,
-          "bytes": 326385
+          "bytes": 331519
         },
         "state/explainer_posted_log.json": {
           "exists": true,
@@ -181,7 +181,7 @@
         },
         "state/third_posted_log.json": {
           "exists": true,
-          "bytes": 1126591
+          "bytes": 1130957
         },
         "state/curiosity_posted_log.json": {
           "exists": true,
@@ -189,7 +189,7 @@
         },
         "state/showrunner_verdicts.jsonl": {
           "exists": true,
-          "bytes": 6412996
+          "bytes": 6503136
         },
         "config/channel_registry.json": {
           "exists": true,
@@ -204,6 +204,11 @@
       "status": "active",
       "summary": "Guardrailed paper-trading system. The SELL brain and executor watchdog are active; the subscription-backed BUY brain and trade executor are intentionally paused until the operator resumes them.",
       "commits": [
+        {
+          "sha": "ccd4ab098d05",
+          "date": "2026-12-08T02:57:12Z",
+          "message": "bot: daily snapshot [skip ci]"
+        },
         {
           "sha": "52afd78a516c",
           "date": "2026-12-06T19:38:40Z",
@@ -223,17 +228,12 @@
           "sha": "c7387605edcd",
           "date": "2026-12-04T09:01:04Z",
           "message": "bot: daily snapshot [skip ci]"
-        },
-        {
-          "sha": "65dd91487852",
-          "date": "2026-12-03T15:53:18Z",
-          "message": "bot: daily snapshot [skip ci]"
         }
       ],
       "commit": {
-        "sha": "52afd78a516c",
-        "date": "2026-12-06T19:38:40Z",
-        "message": "backtest: weekly refresh [skip ci]"
+        "sha": "ccd4ab098d05",
+        "date": "2026-12-08T02:57:12Z",
+        "message": "bot: daily snapshot [skip ci]"
       },
       "vitals": [],
       "private_vitals": [
@@ -253,22 +253,22 @@
         "watchdog.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-05T02:59:21Z",
-          "url": "https://github.com/caleblschulte0-ux/schwab-trader/actions/runs/47470657076"
+          "updated_at": "2026-12-08T07:14:11Z",
+          "url": "https://github.com/caleblschulte0-ux/schwab-trader/actions/runs/48008689901"
         }
       },
       "state_files": {
         "signals/holdings.json": {
           "exists": true,
-          "bytes": 2114
+          "bytes": 2115
         },
         "signals/sim_account.json": {
           "exists": true,
-          "bytes": 17896
+          "bytes": 17942
         },
         "signals/performance.json": {
           "exists": true,
-          "bytes": 4115
+          "bytes": 4162
         },
         "reports/track_record.md": {
           "exists": true,
@@ -359,7 +359,7 @@
           "text": "Get Barkly CI green on the project branch: its 'Production dependency audit' step fails on every push"
         },
         "last_progress_at": "2026-09-23T14:39:43Z",
-        "days_quiet": 75,
+        "days_quiet": 76,
         "commits_7d": 0,
         "open_prs": [
           {
@@ -403,7 +403,7 @@
           "text": "Bring the platform up to date and confirm pnpm test, typecheck and build still pass (last verified 2026-08-06)"
         },
         "last_progress_at": "2026-08-06T02:51:23Z",
-        "days_quiet": 123,
+        "days_quiet": 124,
         "commits_7d": 0,
         "open_prs": [
           {
@@ -435,7 +435,7 @@
           "text": "Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business."
         },
         "hers": null,
-        "last_progress_at": "2026-12-08T00:14:27Z",
+        "last_progress_at": "2026-12-08T11:08:47Z",
         "days_quiet": 0,
         "commits_7d": 30,
         "open_prs": [
@@ -477,7 +477,7 @@
           "text": "Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open"
         },
         "last_progress_at": "2026-09-23T12:07:14Z",
-        "days_quiet": 75,
+        "days_quiet": 76,
         "commits_7d": 0,
         "open_prs": [
           {
