@@ -1,12 +1,12 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-12-07T23:06:10Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-12-08T11:08:46Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
 - source `epa_echo`: ok, scanned 13298 rows, 6 flagged
 - source `cms_care_compare_nh`: FAILED: HTTP Error 403: Forbidden
-- source `sky_watch`: ok, scanned 33 rows, 2 flagged
+- source `sky_watch`: ok, scanned 4 rows, 2 flagged
 - source `sf_food_safety`: ok, scanned 435 rows, 4 flagged
 
 ## 1. Welch, David  (cms_partd_opioids)
@@ -214,14 +214,14 @@ Generated 2026-12-07T23:06:10Z by the deterministic scanner. Each line is a QUES
 - evidence: {"registry_id": "110000427823", "significant_noncomplier": false, "formal_actions": 1, "total_penalties": 0.0, "quarters_with_noncompliance": "2", "compliance": {"overall": "No Violation Identified", "air_caa": "No Violation Identified", "water_cwa": "No Violation Identified", "waste_rcra": "No Violation Identified", "drinking_sdwa": ""}, "industry": "2011: Meat Packing Plants, 2013: Sausages And Other Prepared Meats", "last_inspection": "08/20/2026", "address": "1400 NORTH WEBER AVENUE", "city": "SIOUX FALLS"}
 - next record: what it emits/discharges and who lives nearby; is the violation uncovered locally; a repeat pattern vs one-off
 
-## 42. N5437F  (sky_watch)
-- N5437F (P28A), owner LEGACY AVIATION LLC: non-scheduled aircraft 1575ft near FSD (8nm) -- seen 4 times (repeat; first 2026-11-19)
-- evidence: {"tail": "N5437F", "type": "P28A", "callsign": "N5437F", "owner_operator": "LEGACY AVIATION LLC", "squawk": "1200", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 1575.0, "distance_from_fsd_nm": 7.7, "times_seen": 4, "first_seen": "2026-11-19"}
+## 42. N919SH  (sky_watch)
+- N919SH (EC45), owner AIRBUS HELICOPTERS INC: non-scheduled aircraft 1500ft near FSD (3nm) -- seen 4 times (repeat; first 2026-11-10)
+- evidence: {"tail": "N919SH", "type": "EC45", "callsign": "N919SH", "owner_operator": "AIRBUS HELICOPTERS INC", "squawk": "0101", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 1500.0, "distance_from_fsd_nm": 2.8, "times_seen": 4, "first_seen": "2026-11-10"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
-## 43. N8621E  (sky_watch)
-- N8621E (P28A), owner UPDRAFT LEASING LLC: non-scheduled aircraft 1925ft near FSD (7nm) -- seen 2 times (repeat; first 2026-11-11)
-- evidence: {"tail": "N8621E", "type": "P28A", "callsign": "N8621E", "owner_operator": "UPDRAFT LEASING LLC", "squawk": "1200", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 1925.0, "distance_from_fsd_nm": 6.8, "times_seen": 2, "first_seen": "2026-11-11"}
+## 43. N9022G  (sky_watch)
+- N9022G (A319), owner UMB BANK NA TRUSTEE: non-scheduled aircraft on the ground at FSD (0nm)
+- evidence: {"tail": "N9022G", "type": "A319", "callsign": "N9022G", "owner_operator": "UMB BANK NA TRUSTEE", "squawk": "3671", "military": false, "foreign_registration": false, "on_ground": true, "altitude_ft": null, "distance_from_fsd_nm": 0.4, "times_seen": 1, "first_seen": "2026-12-08"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
 ## 44. KPOT  (sf_food_safety)

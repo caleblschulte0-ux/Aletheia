@@ -468,6 +468,13 @@
     "owner_operator": "NWL CAPITAL HOLDINGS LLC",
     "type": "C560"
   },
+  "N9022G": {
+    "count": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "owner_operator": "UMB BANK NA TRUSTEE",
+    "type": "A319"
+  },
   "N902MS": {
     "count": 1,
     "first_seen": "2026-12-04",
@@ -490,9 +497,9 @@
     "type": "C172"
   },
   "N919SH": {
-    "count": 3,
+    "count": 4,
     "first_seen": "2026-11-10",
-    "last_seen": "2026-11-14",
+    "last_seen": "2026-12-08",
     "owner_operator": "AIRBUS HELICOPTERS INC",
     "type": "EC45"
   },

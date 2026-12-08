@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:06:10Z",
+  "generated_at": "2026-12-08T11:08:46Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,7 +30,7 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 33,
+      "rows_scanned": 4,
       "flagged": 2
     },
     {
@@ -907,21 +907,21 @@
     {
       "check": "sky_watch",
       "kind": "anomaly",
-      "subject": "N5437F",
-      "summary": "N5437F (P28A), owner LEGACY AVIATION LLC: non-scheduled aircraft 1575ft near FSD (8nm) -- seen 4 times (repeat; first 2026-11-19)",
+      "subject": "N919SH",
+      "summary": "N919SH (EC45), owner AIRBUS HELICOPTERS INC: non-scheduled aircraft 1500ft near FSD (3nm) -- seen 4 times (repeat; first 2026-11-10)",
       "evidence": {
-        "tail": "N5437F",
-        "type": "P28A",
-        "callsign": "N5437F",
-        "owner_operator": "LEGACY AVIATION LLC",
-        "squawk": "1200",
+        "tail": "N919SH",
+        "type": "EC45",
+        "callsign": "N919SH",
+        "owner_operator": "AIRBUS HELICOPTERS INC",
+        "squawk": "0101",
         "military": false,
         "foreign_registration": false,
         "on_ground": false,
-        "altitude_ft": 1575.0,
-        "distance_from_fsd_nm": 7.7,
+        "altitude_ft": 1500.0,
+        "distance_from_fsd_nm": 2.8,
         "times_seen": 4,
-        "first_seen": "2026-11-19"
+        "first_seen": "2026-11-10"
       },
       "source": "ADS-B (adsb.fi) + FAA registry",
       "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
@@ -929,22 +929,22 @@
     },
     {
       "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N8621E",
-      "summary": "N8621E (P28A), owner UPDRAFT LEASING LLC: non-scheduled aircraft 1925ft near FSD (7nm) -- seen 2 times (repeat; first 2026-11-11)",
+      "kind": "context",
+      "subject": "N9022G",
+      "summary": "N9022G (A319), owner UMB BANK NA TRUSTEE: non-scheduled aircraft on the ground at FSD (0nm)",
       "evidence": {
-        "tail": "N8621E",
-        "type": "P28A",
-        "callsign": "N8621E",
-        "owner_operator": "UPDRAFT LEASING LLC",
-        "squawk": "1200",
+        "tail": "N9022G",
+        "type": "A319",
+        "callsign": "N9022G",
+        "owner_operator": "UMB BANK NA TRUSTEE",
+        "squawk": "3671",
         "military": false,
         "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 1925.0,
-        "distance_from_fsd_nm": 6.8,
-        "times_seen": 2,
-        "first_seen": "2026-11-11"
+        "on_ground": true,
+        "altitude_ft": null,
+        "distance_from_fsd_nm": 0.4,
+        "times_seen": 1,
+        "first_seen": "2026-12-08"
       },
       "source": "ADS-B (adsb.fi) + FAA registry",
       "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
