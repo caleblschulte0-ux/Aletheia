@@ -216,6 +216,13 @@
     "owner_operator": "PRO AIRE CARGO & CONSULTING INC",
     "type": "C402"
   },
+  "N381CW": {
+    "count": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "owner_operator": "N650RJ LLC",
+    "type": "C650"
+  },
   "N3974L": {
     "count": 2,
     "first_seen": "2026-11-11",
@@ -299,6 +306,13 @@
     "last_seen": "2026-11-28",
     "owner_operator": "BIG MOUNTAIN AVIATION INC",
     "type": "C560"
+  },
+  "N566BH": {
+    "count": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "owner_operator": "BLACK HILLS HELICOPTERS INC",
+    "type": "R66"
   },
   "N5900J": {
     "count": 1,
@@ -490,9 +504,9 @@
     "type": "PC12"
   },
   "N9114Z": {
-    "count": 1,
+    "count": 2,
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-08",
     "owner_operator": "LARSON RICHARD W",
     "type": "C172"
   },
