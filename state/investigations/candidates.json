@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:40:13Z",
+  "generated_at": "2026-12-09T11:46:34Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 20,
-      "flagged": 3
+      "rows_scanned": 6,
+      "flagged": 0
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 48,
+  "candidate_count": 45,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -903,75 +903,6 @@
       "source": "EPA ECHO (enforcement & compliance)",
       "why_him": "a facility's public environmental-compliance record; target the BUSINESS, records-based",
       "next_record": "what it emits/discharges and who lives nearby; is the violation uncovered locally; a repeat pattern vs one-off"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N9114Z",
-      "summary": "N9114Z (C172), owner LARSON RICHARD W: non-scheduled aircraft 3075ft near FSD (9nm) -- seen 2 times (repeat; first 2026-11-28)",
-      "evidence": {
-        "tail": "N9114Z",
-        "type": "C172",
-        "callsign": "N9114Z",
-        "owner_operator": "LARSON RICHARD W",
-        "squawk": "0106",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 3075.0,
-        "distance_from_fsd_nm": 8.5,
-        "times_seen": 2,
-        "first_seen": "2026-11-28"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "context",
-      "subject": "N381CW",
-      "summary": "N381CW (C650), owner N650RJ LLC: non-scheduled aircraft 1300ft near FSD (0nm)",
-      "evidence": {
-        "tail": "N381CW",
-        "type": "C650",
-        "callsign": "MWT381",
-        "owner_operator": "N650RJ LLC",
-        "squawk": "",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 1300.0,
-        "distance_from_fsd_nm": 0.2,
-        "times_seen": 1,
-        "first_seen": "2026-12-08"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "context",
-      "subject": "N566BH",
-      "summary": "N566BH (R66), owner BLACK HILLS HELICOPTERS INC: non-scheduled aircraft 2400ft near FSD (2nm)",
-      "evidence": {
-        "tail": "N566BH",
-        "type": "R66",
-        "callsign": "N566BH",
-        "owner_operator": "BLACK HILLS HELICOPTERS INC",
-        "squawk": "0172",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 2400.0,
-        "distance_from_fsd_nm": 2.3,
-        "times_seen": 1,
-        "first_seen": "2026-12-08"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
     },
     {
       "check": "sf_food_safety",
