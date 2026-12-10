@@ -195,6 +195,13 @@
     "owner_operator": "",
     "type": "SR22"
   },
+  "N325B": {
+    "count": 1,
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "owner_operator": "MJNSLN LLC",
+    "type": "LJ45"
+  },
   "N348BA": {
     "count": 1,
     "first_seen": "2026-11-30",
@@ -287,9 +294,9 @@
     "type": "C56X"
   },
   "N5407R": {
-    "count": 1,
+    "count": 2,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-12-10",
     "owner_operator": "LAKE AREA TECHNICAL COLLEGE",
     "type": "C172"
   },
@@ -427,9 +434,9 @@
     "type": "C172"
   },
   "N8214Y": {
-    "count": 2,
+    "count": 3,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-10",
     "owner_operator": "REGISTRATION PENDING",
     "type": "P28A"
   },
