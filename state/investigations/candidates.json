@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:08:27Z",
+  "generated_at": "2026-12-12T06:00:06Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -23,8 +23,8 @@
     },
     {
       "check": "cms_care_compare_nh",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "ok": true,
+      "rows_scanned": 96,
       "flagged": 0
     },
     {

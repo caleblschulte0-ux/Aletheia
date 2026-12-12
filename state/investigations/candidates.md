@@ -1,11 +1,11 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-12-11T11:08:27Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-12-12T06:00:06Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
 - source `epa_echo`: ok, scanned 13298 rows, 6 flagged
-- source `cms_care_compare_nh`: FAILED: HTTP Error 403: Forbidden
+- source `cms_care_compare_nh`: ok, scanned 96 rows, 0 flagged
 - source `sky_watch`: ok, scanned 4 rows, 0 flagged
 - source `sf_food_safety`: ok, scanned 428 rows, 4 flagged
 
