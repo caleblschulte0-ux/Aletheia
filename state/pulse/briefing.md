@@ -1,40 +1,40 @@
 # Fleet briefing
 
-Generated 2026-12-11T15:18:33Z from fleet registry rev 7 via GitHubSource.
+Generated 2026-12-12T09:42:55Z from fleet registry rev 7 via GitHubSource.
 
 ## 🟢 `Aletheia` — hub (active)
 
 The fleet's single pane of truth: registry, pulse collector, interface, ChatGPT suggestion inbox.
 
-Last commit `562daf2465d5` at 2026-12-11T11:08:27Z: investigate: 2026-12-11T11:08Z
+Last commit `9d8857d9ca82` at 2026-12-12T06:00:06Z: investigate: 2026-12-12T06:00Z
 
 Watched workflows:
-- `pulse.yml`: success at 2026-12-10T22:59:45Z
+- `pulse.yml`: success at 2026-12-11T15:19:05Z
 - `ci.yml`: success at 2026-11-11T04:54:54Z
 
 ## 🔴 `Shorts-pipeline` — youtube-automation (active)
 
 Multi-channel automated YouTube pipeline (trending, explainer, curiosity, third) with Claude brains, a fail-closed showrunner gate, and a daily ChatGPT media/authoring exchange.
 
-Last commit `bfc4567be7af` at 2026-12-11T14:50:13Z: claim: mailbox verdicts 2026-12-11T14:50Z [skip ci]
+Last commit `a503db8e8872` at 2026-12-12T08:56:17Z: claim: mailbox verdicts 2026-12-12T08:56Z [skip ci]
 
-Vitals — trending posted: 664 · explainer posted: 433 · third posted: unreadable (ValueError: state/third_posted_log.json is not a base64-encoded file) · curiosity posted: 1
+Vitals — trending posted: 664 · explainer posted: 434 · third posted: unreadable (ValueError: state/third_posted_log.json is not a base64-encoded file) · curiosity posted: 1
 
 Watched workflows:
-- `daily.yml`: cancelled at 2026-12-11T12:15:56Z
-- `exchange_phase_a.yml`: success at 2026-12-11T13:43:33Z
-- `exchange_phase_b.yml`: success at 2026-12-11T14:46:10Z
-- `story_forge.yml`: success at 2026-12-11T05:46:06Z
-- `third.yml`: failure at 2026-12-11T12:35:35Z
-- `explainer.yml`: success at 2026-12-11T14:01:09Z
-- `retro.yml`: success at 2026-12-11T15:12:35Z
-- `doctor.yml`: success at 2026-12-11T05:31:15Z
+- `daily.yml`: success at 2026-12-12T07:11:46Z
+- `exchange_phase_a.yml`: success at 2026-12-12T05:49:50Z
+- `exchange_phase_b.yml`: success at 2026-12-12T07:08:21Z
+- `story_forge.yml`: success at 2026-12-12T05:46:00Z
+- `third.yml`: failure at 2026-12-12T05:18:01Z
+- `explainer.yml`: success at 2026-12-12T09:07:25Z
+- `retro.yml`: success at 2026-12-12T00:31:09Z
+- `doctor.yml`: success at 2026-12-12T05:31:19Z
 
 ## 🟢 `schwab-trader` — trading-bot (active)
 
 Guardrailed paper-trading system. The SELL brain and executor watchdog are active; the subscription-backed BUY brain and trade executor are intentionally paused until the operator resumes them.
 
-Last commit `df52182ce0a1` at 2026-12-11T06:34:13Z: bot: daily snapshot [skip ci]
+Last commit `7eb41d824253` at 2026-12-12T06:31:40Z: bot: daily snapshot [skip ci]
 Vitals withheld (5, on his own screen): realized P&L, win rate, closed trades, open positions, cash
 
 Watched workflows:
@@ -66,7 +66,7 @@ Last commit `41ea84afb060` at 2026-06-03T15:08:19Z: Initial commit
 
 - **Barkly** (`Money_Machine` @ `claude/barkley-mvp-mobile-qbegtj`, low risk): 0/8 steps; last human or builder commit 2026-09-23T14:39:43Z; next step 1 (thea): Get Barkly CI green on the project branch: its 'Production dependency audit' step fails on every push
 - **Holdco platform** (`Money_Machine` @ `claude/ai-holdco-master-playbook-i5q80w`, low risk): 0/5 steps; last human or builder commit 2026-08-06T02:51:23Z; next step 1 (caleb): Pick the one offer to test first and write it as one sentence in docs/NEXT_OFFER.md on the holdco branch (or tell any Claude session to)
-- **Instagram Auto Post Setup** (`Aletheia` @ `live`, high risk): 0/4 steps; last human or builder commit 2026-12-11T11:08:27Z; next step 1 (caleb): Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business.
+- **Instagram Auto Post Setup** (`Aletheia` @ `live`, high risk): 0/4 steps; last human or builder commit 2026-12-12T06:00:06Z; next step 1 (caleb): Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business.
 - **Open Range demo films** (`Money_Machine` @ `claude/open-range-promo-video-4n7k7o`, low risk): 0/4 steps; last human or builder commit 2026-09-23T12:07:14Z; next step 1 (thea): Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open
 - **Schwab trader** (`schwab-trader` @ `main`, high risk): 0/5 steps; last human or builder commit never; next step 1 (caleb): Answer the sell approval waiting since June 26 (schwab-trader issue #5): comment approve, hold, or close it
 
