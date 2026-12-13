@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:32:23Z",
+  "generated_at": "2026-12-13T13:40:52Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -18,7 +18,7 @@
     {
       "check": "epa_echo",
       "ok": true,
-      "rows_scanned": 13298,
+      "rows_scanned": 13299,
       "flagged": 6
     },
     {
@@ -30,7 +30,7 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 14,
+      "rows_scanned": 8,
       "flagged": 0
     },
     {
