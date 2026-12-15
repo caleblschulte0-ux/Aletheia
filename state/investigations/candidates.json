@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:20:38Z",
+  "generated_at": "2026-12-15T23:32:31Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 22,
-      "flagged": 3
+      "rows_scanned": 16,
+      "flagged": 0
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 42,
+  "candidate_count": 39,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -741,75 +741,6 @@
       "why_him": "a licensed professional's public prescribing record; target the FACILITY/clinic, records-based, never a patient",
       "next_record": "which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history",
       "data_year": "2023"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N127AR",
-      "summary": "N127AR (C208), owner AIRCRAFT UNLIMITED INC: non-scheduled aircraft 5525ft near FSD (11nm) -- seen 2 times (repeat; first 2026-11-20)",
-      "evidence": {
-        "tail": "N127AR",
-        "type": "C208",
-        "callsign": "CCQ1581",
-        "owner_operator": "AIRCRAFT UNLIMITED INC",
-        "squawk": "4567",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 5525.0,
-        "distance_from_fsd_nm": 10.8,
-        "times_seen": 2,
-        "first_seen": "2026-11-20"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "context",
-      "subject": "N430SD",
-      "summary": "N430SD (C172), owner MEDARY AVIATION LLC: non-scheduled aircraft 4375ft near FSD (6nm)",
-      "evidence": {
-        "tail": "N430SD",
-        "type": "C172",
-        "callsign": "N430SD",
-        "owner_operator": "MEDARY AVIATION LLC",
-        "squawk": "0117",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 4375.0,
-        "distance_from_fsd_nm": 6.0,
-        "times_seen": 1,
-        "first_seen": "2026-12-15"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "context",
-      "subject": "N355TF",
-      "summary": "N355TF (S22T), owner CIRRUS DESIGN CORP: non-scheduled aircraft 2925ft near FSD (5nm)",
-      "evidence": {
-        "tail": "N355TF",
-        "type": "S22T",
-        "callsign": "N355TF",
-        "owner_operator": "CIRRUS DESIGN CORP",
-        "squawk": "6574",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 2925.0,
-        "distance_from_fsd_nm": 5.3,
-        "times_seen": 1,
-        "first_seen": "2026-12-15"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
     },
     {
       "check": "sf_food_safety",
