@@ -365,3 +365,5 @@
 {"ts": "2026-12-14T02:17:48Z", "kind": "brief", "actor": "aletheia", "subject": "fleet", "text": "morning brief composed for 2026-12-13"}
 {"ts": "2026-12-15T08:10:42Z", "kind": "brief", "actor": "aletheia", "subject": "fleet", "text": "morning brief composed for 2026-12-14"}
 {"ts": "2026-12-16T04:54:42Z", "kind": "brief", "actor": "aletheia", "subject": "fleet", "text": "morning brief composed for 2026-12-15"}
+{"ts": "2026-12-16T08:40:21Z", "kind": "recovery", "actor": "aletheia", "subject": "repo:shorts_pipeline", "text": "health red -> green"}
+{"ts": "2026-12-16T08:40:23Z", "kind": "recovery", "actor": "aletheia", "subject": "sentinel", "text": "fleet recovered — alert issue closed"}
