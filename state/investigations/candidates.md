@@ -1,13 +1,13 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-12-15T23:32:31Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-12-16T11:50:36Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
 - source `epa_echo`: FAILED: HTTP Error 429: Too Many Requests
 - source `cms_care_compare_nh`: ok, scanned 96 rows, 0 flagged
-- source `sky_watch`: ok, scanned 16 rows, 0 flagged
-- source `sf_food_safety`: ok, scanned 428 rows, 4 flagged
+- source `sky_watch`: ok, scanned 5 rows, 0 flagged
+- source `sf_food_safety`: ok, scanned 436 rows, 4 flagged
 
 ## 1. Welch, David  (cms_partd_opioids)
 - Physician Assistant prescriber with 1091 long-acting-opioid claims -- a pain-clinic load from a non-pain specialty
