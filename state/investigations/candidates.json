@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:50:36Z",
+  "generated_at": "2026-12-16T21:16:44Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 5,
-      "flagged": 0
+      "rows_scanned": 21,
+      "flagged": 1
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 39,
+  "candidate_count": 40,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -741,6 +741,29 @@
       "why_him": "a licensed professional's public prescribing record; target the FACILITY/clinic, records-based, never a patient",
       "next_record": "which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history",
       "data_year": "2023"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "anomaly",
+      "subject": "DCM2113",
+      "summary": "DCM2113: non-scheduled aircraft 6150ft near FSD (15nm) -- seen 2 times (repeat; first 2026-11-08)",
+      "evidence": {
+        "tail": "",
+        "type": "",
+        "callsign": "DCM2113",
+        "owner_operator": "",
+        "squawk": "3553",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 6150.0,
+        "distance_from_fsd_nm": 15.0,
+        "times_seen": 2,
+        "first_seen": "2026-11-08"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
     },
     {
       "check": "sf_food_safety",
