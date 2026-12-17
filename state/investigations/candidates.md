@@ -1,12 +1,12 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-12-16T21:16:44Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-12-17T01:52:08Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
-- source `epa_echo`: FAILED: HTTP Error 429: Too Many Requests
+- source `epa_echo`: FAILED: The read operation timed out
 - source `cms_care_compare_nh`: ok, scanned 96 rows, 0 flagged
-- source `sky_watch`: ok, scanned 21 rows, 1 flagged
+- source `sky_watch`: ok, scanned 19 rows, 1 flagged
 - source `sf_food_safety`: ok, scanned 436 rows, 4 flagged
 
 ## 1. Welch, David  (cms_partd_opioids)
@@ -184,9 +184,9 @@ Generated 2026-12-16T21:16:44Z by the deterministic scanner. Each line is a QUES
 - evidence: {"npi": "1235195041", "specialty": "Family Practice", "antipsychotic_ge65_claims": 102, "antipsychotic_ge65_patients": 17, "claims_per_patient": 6.0, "avg_patient_age": 78.7, "address": "1115 E 20th St", "city": "Sioux Falls"}
 - next record: which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history
 
-## 36. DCM2113  (sky_watch)
-- DCM2113: non-scheduled aircraft 6150ft near FSD (15nm) -- seen 2 times (repeat; first 2026-11-08)
-- evidence: {"tail": "", "type": "", "callsign": "DCM2113", "owner_operator": "", "squawk": "3553", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 6150.0, "distance_from_fsd_nm": 15.0, "times_seen": 2, "first_seen": "2026-11-08"}
+## 36. N114AX  (sky_watch)
+- N114AX (B190), owner ALPINE AVIATION INC: non-scheduled aircraft 3000ft near FSD (5nm)
+- evidence: {"tail": "N114AX", "type": "B190", "callsign": "AIP1577", "owner_operator": "ALPINE AVIATION INC", "squawk": "4220", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 3000.0, "distance_from_fsd_nm": 5.2, "times_seen": 1, "first_seen": "2026-12-17"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
 ## 37. KPOT  (sf_food_safety)
