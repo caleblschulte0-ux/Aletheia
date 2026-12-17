@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:59:17Z",
+  "generated_at": "2026-12-17T22:20:15Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 42,
-      "flagged": 5
+      "rows_scanned": 32,
+      "flagged": 4
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 44,
+  "candidate_count": 43,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -744,89 +744,20 @@
     },
     {
       "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N5407R",
-      "summary": "N5407R (C172), owner LAKE AREA TECHNICAL COLLEGE: non-scheduled aircraft 4275ft near FSD (13nm) -- seen 3 times (repeat; first 2026-11-13)",
-      "evidence": {
-        "tail": "N5407R",
-        "type": "C172",
-        "callsign": "N5407R",
-        "owner_operator": "LAKE AREA TECHNICAL COLLEGE",
-        "squawk": "0152",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 4275.0,
-        "distance_from_fsd_nm": 12.5,
-        "times_seen": 3,
-        "first_seen": "2026-11-13"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N889SD",
-      "summary": "N889SD (C172), owner MEDARY AVIATION LLC: non-scheduled aircraft 3300ft near FSD (10nm) -- seen 3 times (repeat; first 2026-11-10)",
-      "evidence": {
-        "tail": "N889SD",
-        "type": "C172",
-        "callsign": "N889SD",
-        "owner_operator": "MEDARY AVIATION LLC",
-        "squawk": "0154",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 3300.0,
-        "distance_from_fsd_nm": 9.5,
-        "times_seen": 3,
-        "first_seen": "2026-11-10"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N348BA",
-      "summary": "N348BA (CL35), owner BILLION AIR LLC: non-scheduled aircraft on the ground at FSD (1nm) -- seen 2 times (repeat; first 2026-11-30)",
-      "evidence": {
-        "tail": "N348BA",
-        "type": "CL35",
-        "callsign": "N348BA",
-        "owner_operator": "BILLION AIR LLC",
-        "squawk": "2644",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": true,
-        "altitude_ft": null,
-        "distance_from_fsd_nm": 0.6,
-        "times_seen": 2,
-        "first_seen": "2026-11-30"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
       "kind": "context",
-      "subject": "N4575X",
-      "summary": "N4575X (P28A), owner PAR MAR BLUFFS LLC: non-scheduled aircraft 2575ft near FSD (12nm)",
+      "subject": "N2525P",
+      "summary": "N2525P (SR20), owner ABLE II ORTHOTICS AND PROSTHETICS INC: non-scheduled aircraft 4600ft near FSD (13nm)",
       "evidence": {
-        "tail": "N4575X",
-        "type": "P28A",
-        "callsign": "N4575X",
-        "owner_operator": "PAR MAR BLUFFS LLC",
+        "tail": "N2525P",
+        "type": "SR20",
+        "callsign": "N2525P",
+        "owner_operator": "ABLE II ORTHOTICS AND PROSTHETICS INC",
         "squawk": "1200",
         "military": false,
         "foreign_registration": false,
         "on_ground": false,
-        "altitude_ft": 2575.0,
-        "distance_from_fsd_nm": 11.8,
+        "altitude_ft": 4600.0,
+        "distance_from_fsd_nm": 12.6,
         "times_seen": 1,
         "first_seen": "2026-12-17"
       },
@@ -837,19 +768,65 @@
     {
       "check": "sky_watch",
       "kind": "context",
-      "subject": "N863SP",
-      "summary": "N863SP (C172), owner LEGACY AVIATION LLC: non-scheduled aircraft 1600ft near FSD (8nm)",
+      "subject": "N50VP",
+      "summary": "N50VP (BE9L), owner DALE AVIATION INC: non-scheduled aircraft 1750ft near FSD (2nm)",
       "evidence": {
-        "tail": "N863SP",
-        "type": "C172",
-        "callsign": "N863SP",
-        "owner_operator": "LEGACY AVIATION LLC",
-        "squawk": "",
+        "tail": "N50VP",
+        "type": "BE9L",
+        "callsign": "N50VP",
+        "owner_operator": "DALE AVIATION INC",
+        "squawk": "0653",
         "military": false,
         "foreign_registration": false,
         "on_ground": false,
-        "altitude_ft": 1600.0,
-        "distance_from_fsd_nm": 7.8,
+        "altitude_ft": 1750.0,
+        "distance_from_fsd_nm": 1.7,
+        "times_seen": 1,
+        "first_seen": "2026-12-17"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "context",
+      "subject": "N103BG",
+      "summary": "N103BG (GYRO), owner LA GYROPLANE AVIATION INC: non-scheduled aircraft 2300ft near FSD (6nm)",
+      "evidence": {
+        "tail": "N103BG",
+        "type": "GYRO",
+        "callsign": "N103BG",
+        "owner_operator": "LA GYROPLANE AVIATION INC",
+        "squawk": "0120",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 2300.0,
+        "distance_from_fsd_nm": 5.8,
+        "times_seen": 1,
+        "first_seen": "2026-12-17"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "context",
+      "subject": "N975KA",
+      "summary": "N975KA (BE30), owner SOUTH DAKOTA DEPARTMENT OF TRANSPORTATION: non-scheduled aircraft 4225ft near FSD (7nm)",
+      "evidence": {
+        "tail": "N975KA",
+        "type": "BE30",
+        "callsign": "N975KA",
+        "owner_operator": "SOUTH DAKOTA DEPARTMENT OF TRANSPORTATION",
+        "squawk": "1357",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 4225.0,
+        "distance_from_fsd_nm": 6.6,
         "times_seen": 1,
         "first_seen": "2026-12-17"
       },

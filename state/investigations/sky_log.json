@@ -41,6 +41,13 @@
     "owner_operator": "",
     "type": ""
   },
+  "N103BG": {
+    "count": 1,
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "owner_operator": "LA GYROPLANE AVIATION INC",
+    "type": "GYRO"
+  },
   "N108BM": {
     "count": 1,
     "first_seen": "2026-11-18",
@@ -159,6 +166,13 @@
     "last_seen": "2026-11-07",
     "owner_operator": "OENOVATION LLC",
     "type": "PC24"
+  },
+  "N2525P": {
+    "count": 1,
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "owner_operator": "ABLE II ORTHOTICS AND PROSTHETICS INC",
+    "type": "SR20"
   },
   "N273DV": {
     "count": 1,
@@ -299,6 +313,13 @@
     "last_seen": "2026-11-08",
     "owner_operator": "BANK OF UTAH TRUSTEE",
     "type": "SB20"
+  },
+  "N50VP": {
+    "count": 1,
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "owner_operator": "DALE AVIATION INC",
+    "type": "BE9L"
   },
   "N525F": {
     "count": 2,
@@ -572,5 +593,12 @@
     "last_seen": "2026-11-14",
     "owner_operator": "MILLER CODY J",
     "type": "BE35"
+  },
+  "N975KA": {
+    "count": 1,
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "owner_operator": "SOUTH DAKOTA DEPARTMENT OF TRANSPORTATION",
+    "type": "BE30"
   }
 }

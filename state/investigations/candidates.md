@@ -1,12 +1,12 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-12-17T17:59:17Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-12-17T22:20:15Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
 - source `epa_echo`: FAILED: HTTP Error 429: Too Many Requests
 - source `cms_care_compare_nh`: ok, scanned 96 rows, 0 flagged
-- source `sky_watch`: ok, scanned 42 rows, 5 flagged
+- source `sky_watch`: ok, scanned 32 rows, 4 flagged
 - source `sf_food_safety`: ok, scanned 436 rows, 4 flagged
 
 ## 1. Welch, David  (cms_partd_opioids)
@@ -184,47 +184,42 @@ Generated 2026-12-17T17:59:17Z by the deterministic scanner. Each line is a QUES
 - evidence: {"npi": "1235195041", "specialty": "Family Practice", "antipsychotic_ge65_claims": 102, "antipsychotic_ge65_patients": 17, "claims_per_patient": 6.0, "avg_patient_age": 78.7, "address": "1115 E 20th St", "city": "Sioux Falls"}
 - next record: which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history
 
-## 36. N5407R  (sky_watch)
-- N5407R (C172), owner LAKE AREA TECHNICAL COLLEGE: non-scheduled aircraft 4275ft near FSD (13nm) -- seen 3 times (repeat; first 2026-11-13)
-- evidence: {"tail": "N5407R", "type": "C172", "callsign": "N5407R", "owner_operator": "LAKE AREA TECHNICAL COLLEGE", "squawk": "0152", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 4275.0, "distance_from_fsd_nm": 12.5, "times_seen": 3, "first_seen": "2026-11-13"}
+## 36. N2525P  (sky_watch)
+- N2525P (SR20), owner ABLE II ORTHOTICS AND PROSTHETICS INC: non-scheduled aircraft 4600ft near FSD (13nm)
+- evidence: {"tail": "N2525P", "type": "SR20", "callsign": "N2525P", "owner_operator": "ABLE II ORTHOTICS AND PROSTHETICS INC", "squawk": "1200", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 4600.0, "distance_from_fsd_nm": 12.6, "times_seen": 1, "first_seen": "2026-12-17"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
-## 37. N889SD  (sky_watch)
-- N889SD (C172), owner MEDARY AVIATION LLC: non-scheduled aircraft 3300ft near FSD (10nm) -- seen 3 times (repeat; first 2026-11-10)
-- evidence: {"tail": "N889SD", "type": "C172", "callsign": "N889SD", "owner_operator": "MEDARY AVIATION LLC", "squawk": "0154", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 3300.0, "distance_from_fsd_nm": 9.5, "times_seen": 3, "first_seen": "2026-11-10"}
+## 37. N50VP  (sky_watch)
+- N50VP (BE9L), owner DALE AVIATION INC: non-scheduled aircraft 1750ft near FSD (2nm)
+- evidence: {"tail": "N50VP", "type": "BE9L", "callsign": "N50VP", "owner_operator": "DALE AVIATION INC", "squawk": "0653", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 1750.0, "distance_from_fsd_nm": 1.7, "times_seen": 1, "first_seen": "2026-12-17"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
-## 38. N348BA  (sky_watch)
-- N348BA (CL35), owner BILLION AIR LLC: non-scheduled aircraft on the ground at FSD (1nm) -- seen 2 times (repeat; first 2026-11-30)
-- evidence: {"tail": "N348BA", "type": "CL35", "callsign": "N348BA", "owner_operator": "BILLION AIR LLC", "squawk": "2644", "military": false, "foreign_registration": false, "on_ground": true, "altitude_ft": null, "distance_from_fsd_nm": 0.6, "times_seen": 2, "first_seen": "2026-11-30"}
+## 38. N103BG  (sky_watch)
+- N103BG (GYRO), owner LA GYROPLANE AVIATION INC: non-scheduled aircraft 2300ft near FSD (6nm)
+- evidence: {"tail": "N103BG", "type": "GYRO", "callsign": "N103BG", "owner_operator": "LA GYROPLANE AVIATION INC", "squawk": "0120", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 2300.0, "distance_from_fsd_nm": 5.8, "times_seen": 1, "first_seen": "2026-12-17"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
-## 39. N4575X  (sky_watch)
-- N4575X (P28A), owner PAR MAR BLUFFS LLC: non-scheduled aircraft 2575ft near FSD (12nm)
-- evidence: {"tail": "N4575X", "type": "P28A", "callsign": "N4575X", "owner_operator": "PAR MAR BLUFFS LLC", "squawk": "1200", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 2575.0, "distance_from_fsd_nm": 11.8, "times_seen": 1, "first_seen": "2026-12-17"}
+## 39. N975KA  (sky_watch)
+- N975KA (BE30), owner SOUTH DAKOTA DEPARTMENT OF TRANSPORTATION: non-scheduled aircraft 4225ft near FSD (7nm)
+- evidence: {"tail": "N975KA", "type": "BE30", "callsign": "N975KA", "owner_operator": "SOUTH DAKOTA DEPARTMENT OF TRANSPORTATION", "squawk": "1357", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 4225.0, "distance_from_fsd_nm": 6.6, "times_seen": 1, "first_seen": "2026-12-17"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
-## 40. N863SP  (sky_watch)
-- N863SP (C172), owner LEGACY AVIATION LLC: non-scheduled aircraft 1600ft near FSD (8nm)
-- evidence: {"tail": "N863SP", "type": "C172", "callsign": "N863SP", "owner_operator": "LEGACY AVIATION LLC", "squawk": "", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 1600.0, "distance_from_fsd_nm": 7.8, "times_seen": 1, "first_seen": "2026-12-17"}
-- next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
-
-## 41. KPOT  (sf_food_safety)
+## 40. KPOT  (sf_food_safety)
 - KPOT (2814 S LOUISE AVE): 9 critical food-safety violations across 2 inspections, including 'CROSS CONTAMINATION' cited 5x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 5092, "address": "2814 S LOUISE AVE", "site_type": "Food Facility", "critical_violations": 9, "inspections": 2, "recent_scores": [84.0, 89.0], "recurring_critical_codes": [{"code": "8", "times": 5}, {"code": "37", "times": 3}], "worst_hazard": "CROSS CONTAMINATION"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
 
-## 42. PLAZA AZTECA  (sf_food_safety)
+## 41. PLAZA AZTECA  (sf_food_safety)
 - PLAZA AZTECA (3500 W 69TH ST): 9 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 4x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 4610, "address": "3500 W 69TH ST", "site_type": "Restaurant", "critical_violations": 9, "inspections": 2, "recent_scores": [81.0], "recurring_critical_codes": [{"code": "37", "times": 4}, {"code": "12", "times": 3}, {"code": "44", "times": 2}], "worst_hazard": "HANDWASHING LAVATORIES AND SUPPLIES"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
 
-## 43. FUJI SUSHI & HIBACHI  (sf_food_safety)
+## 42. FUJI SUSHI & HIBACHI  (sf_food_safety)
 - FUJI SUSHI & HIBACHI (2801 W 41ST ST): 7 critical food-safety violations across 2 inspections, including 'CROSS CONTAMINATION' cited 3x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 4082, "address": "2801 W 41ST ST", "site_type": "Restaurant", "critical_violations": 7, "inspections": 2, "recent_scores": [82.0, 80.0], "recurring_critical_codes": [{"code": "8", "times": 3}], "worst_hazard": "CROSS CONTAMINATION"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
 
-## 44. HOOK AND LADDER  (sf_food_safety)
+## 43. HOOK AND LADDER  (sf_food_safety)
 - HOOK AND LADDER (323 S WHITEWOOD CIR): 6 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 3x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 4994, "address": "323 S WHITEWOOD CIR", "site_type": "Restaurant", "critical_violations": 6, "inspections": 2, "recent_scores": [84.0, 90.0], "recurring_critical_codes": [{"code": "37", "times": 3}], "worst_hazard": "HANDWASHING LAVATORIES AND SUPPLIES"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
