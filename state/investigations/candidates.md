@@ -1,12 +1,12 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-12-17T22:20:15Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-12-18T05:41:28Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
 - source `epa_echo`: FAILED: HTTP Error 429: Too Many Requests
 - source `cms_care_compare_nh`: ok, scanned 96 rows, 0 flagged
-- source `sky_watch`: ok, scanned 32 rows, 4 flagged
+- source `sky_watch`: ok, scanned 12 rows, 0 flagged
 - source `sf_food_safety`: ok, scanned 436 rows, 4 flagged
 
 ## 1. Welch, David  (cms_partd_opioids)
@@ -184,42 +184,22 @@ Generated 2026-12-17T22:20:15Z by the deterministic scanner. Each line is a QUES
 - evidence: {"npi": "1235195041", "specialty": "Family Practice", "antipsychotic_ge65_claims": 102, "antipsychotic_ge65_patients": 17, "claims_per_patient": 6.0, "avg_patient_age": 78.7, "address": "1115 E 20th St", "city": "Sioux Falls"}
 - next record: which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history
 
-## 36. N2525P  (sky_watch)
-- N2525P (SR20), owner ABLE II ORTHOTICS AND PROSTHETICS INC: non-scheduled aircraft 4600ft near FSD (13nm)
-- evidence: {"tail": "N2525P", "type": "SR20", "callsign": "N2525P", "owner_operator": "ABLE II ORTHOTICS AND PROSTHETICS INC", "squawk": "1200", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 4600.0, "distance_from_fsd_nm": 12.6, "times_seen": 1, "first_seen": "2026-12-17"}
-- next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
-
-## 37. N50VP  (sky_watch)
-- N50VP (BE9L), owner DALE AVIATION INC: non-scheduled aircraft 1750ft near FSD (2nm)
-- evidence: {"tail": "N50VP", "type": "BE9L", "callsign": "N50VP", "owner_operator": "DALE AVIATION INC", "squawk": "0653", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 1750.0, "distance_from_fsd_nm": 1.7, "times_seen": 1, "first_seen": "2026-12-17"}
-- next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
-
-## 38. N103BG  (sky_watch)
-- N103BG (GYRO), owner LA GYROPLANE AVIATION INC: non-scheduled aircraft 2300ft near FSD (6nm)
-- evidence: {"tail": "N103BG", "type": "GYRO", "callsign": "N103BG", "owner_operator": "LA GYROPLANE AVIATION INC", "squawk": "0120", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 2300.0, "distance_from_fsd_nm": 5.8, "times_seen": 1, "first_seen": "2026-12-17"}
-- next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
-
-## 39. N975KA  (sky_watch)
-- N975KA (BE30), owner SOUTH DAKOTA DEPARTMENT OF TRANSPORTATION: non-scheduled aircraft 4225ft near FSD (7nm)
-- evidence: {"tail": "N975KA", "type": "BE30", "callsign": "N975KA", "owner_operator": "SOUTH DAKOTA DEPARTMENT OF TRANSPORTATION", "squawk": "1357", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 4225.0, "distance_from_fsd_nm": 6.6, "times_seen": 1, "first_seen": "2026-12-17"}
-- next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
-
-## 40. KPOT  (sf_food_safety)
+## 36. KPOT  (sf_food_safety)
 - KPOT (2814 S LOUISE AVE): 9 critical food-safety violations across 2 inspections, including 'CROSS CONTAMINATION' cited 5x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 5092, "address": "2814 S LOUISE AVE", "site_type": "Food Facility", "critical_violations": 9, "inspections": 2, "recent_scores": [84.0, 89.0], "recurring_critical_codes": [{"code": "8", "times": 5}, {"code": "37", "times": 3}], "worst_hazard": "CROSS CONTAMINATION"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
 
-## 41. PLAZA AZTECA  (sf_food_safety)
+## 37. PLAZA AZTECA  (sf_food_safety)
 - PLAZA AZTECA (3500 W 69TH ST): 9 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 4x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 4610, "address": "3500 W 69TH ST", "site_type": "Restaurant", "critical_violations": 9, "inspections": 2, "recent_scores": [81.0], "recurring_critical_codes": [{"code": "37", "times": 4}, {"code": "12", "times": 3}, {"code": "44", "times": 2}], "worst_hazard": "HANDWASHING LAVATORIES AND SUPPLIES"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
 
-## 42. FUJI SUSHI & HIBACHI  (sf_food_safety)
+## 38. FUJI SUSHI & HIBACHI  (sf_food_safety)
 - FUJI SUSHI & HIBACHI (2801 W 41ST ST): 7 critical food-safety violations across 2 inspections, including 'CROSS CONTAMINATION' cited 3x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 4082, "address": "2801 W 41ST ST", "site_type": "Restaurant", "critical_violations": 7, "inspections": 2, "recent_scores": [82.0, 80.0], "recurring_critical_codes": [{"code": "8", "times": 3}], "worst_hazard": "CROSS CONTAMINATION"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
 
-## 43. HOOK AND LADDER  (sf_food_safety)
+## 39. HOOK AND LADDER  (sf_food_safety)
 - HOOK AND LADDER (323 S WHITEWOOD CIR): 6 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 3x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 4994, "address": "323 S WHITEWOOD CIR", "site_type": "Restaurant", "critical_violations": 6, "inspections": 2, "recent_scores": [84.0, 90.0], "recurring_critical_codes": [{"code": "37", "times": 3}], "worst_hazard": "HANDWASHING LAVATORIES AND SUPPLIES"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
