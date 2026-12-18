@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:07:32Z",
+  "generated_at": "2026-12-18T19:55:27Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -18,7 +18,7 @@
     {
       "check": "epa_echo",
       "ok": false,
-      "error": "HTTP Error 429: Too Many Requests",
+      "error": "The read operation timed out",
       "flagged": 0
     },
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 11,
-      "flagged": 0
+      "rows_scanned": 15,
+      "flagged": 1
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 39,
+  "candidate_count": 40,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -741,6 +741,29 @@
       "why_him": "a licensed professional's public prescribing record; target the FACILITY/clinic, records-based, never a patient",
       "next_record": "which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history",
       "data_year": "2023"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "context",
+      "subject": "N69743",
+      "summary": "N69743 (C310), owner HOWARD RICHARD J, THORSON KATHRYN M: non-scheduled aircraft 3650ft near FSD (7nm)",
+      "evidence": {
+        "tail": "N69743",
+        "type": "C310",
+        "callsign": "N69743",
+        "owner_operator": "HOWARD RICHARD J, THORSON KATHRYN M",
+        "squawk": "0135",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 3650.0,
+        "distance_from_fsd_nm": 6.9,
+        "times_seen": 1,
+        "first_seen": "2026-12-18"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
     },
     {
       "check": "sf_food_safety",
