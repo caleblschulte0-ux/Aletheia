@@ -1,12 +1,12 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-12-19T00:46:12Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-12-19T09:30:23Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
 - source `epa_echo`: FAILED: The read operation timed out
 - source `cms_care_compare_nh`: ok, scanned 96 rows, 0 flagged
-- source `sky_watch`: ok, scanned 21 rows, 1 flagged
+- source `sky_watch`: ok, scanned 8 rows, 0 flagged
 - source `sf_food_safety`: ok, scanned 436 rows, 4 flagged
 
 ## 1. Welch, David  (cms_partd_opioids)
@@ -184,27 +184,22 @@ Generated 2026-12-19T00:46:12Z by the deterministic scanner. Each line is a QUES
 - evidence: {"npi": "1235195041", "specialty": "Family Practice", "antipsychotic_ge65_claims": 102, "antipsychotic_ge65_patients": 17, "claims_per_patient": 6.0, "avg_patient_age": 78.7, "address": "1115 E 20th St", "city": "Sioux Falls"}
 - next record: which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history
 
-## 36. N761BV  (sky_watch)
-- N761BV (T210), owner N761BV LLC: non-scheduled aircraft 6000ft near FSD (13nm) -- seen 2 times (repeat; first 2026-11-08)
-- evidence: {"tail": "N761BV", "type": "T210", "callsign": "N761BV", "owner_operator": "N761BV LLC", "squawk": "3225", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 6000.0, "distance_from_fsd_nm": 13.1, "times_seen": 2, "first_seen": "2026-11-08"}
-- next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
-
-## 37. KPOT  (sf_food_safety)
+## 36. KPOT  (sf_food_safety)
 - KPOT (2814 S LOUISE AVE): 9 critical food-safety violations across 2 inspections, including 'CROSS CONTAMINATION' cited 5x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 5092, "address": "2814 S LOUISE AVE", "site_type": "Food Facility", "critical_violations": 9, "inspections": 2, "recent_scores": [84.0, 89.0], "recurring_critical_codes": [{"code": "8", "times": 5}, {"code": "37", "times": 3}], "worst_hazard": "CROSS CONTAMINATION"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
 
-## 38. PLAZA AZTECA  (sf_food_safety)
+## 37. PLAZA AZTECA  (sf_food_safety)
 - PLAZA AZTECA (3500 W 69TH ST): 9 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 4x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 4610, "address": "3500 W 69TH ST", "site_type": "Restaurant", "critical_violations": 9, "inspections": 2, "recent_scores": [81.0], "recurring_critical_codes": [{"code": "37", "times": 4}, {"code": "12", "times": 3}, {"code": "44", "times": 2}], "worst_hazard": "HANDWASHING LAVATORIES AND SUPPLIES"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
 
-## 39. FUJI SUSHI & HIBACHI  (sf_food_safety)
+## 38. FUJI SUSHI & HIBACHI  (sf_food_safety)
 - FUJI SUSHI & HIBACHI (2801 W 41ST ST): 7 critical food-safety violations across 2 inspections, including 'CROSS CONTAMINATION' cited 3x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 4082, "address": "2801 W 41ST ST", "site_type": "Restaurant", "critical_violations": 7, "inspections": 2, "recent_scores": [82.0, 80.0], "recurring_critical_codes": [{"code": "8", "times": 3}], "worst_hazard": "CROSS CONTAMINATION"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it
 
-## 40. HOOK AND LADDER  (sf_food_safety)
+## 39. HOOK AND LADDER  (sf_food_safety)
 - HOOK AND LADDER (323 S WHITEWOOD CIR): 6 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 3x -- a recurring, uncorrected hazard
 - evidence: {"site_no": 4994, "address": "323 S WHITEWOOD CIR", "site_type": "Restaurant", "critical_violations": 6, "inspections": 2, "recent_scores": [84.0, 90.0], "recurring_critical_codes": [{"code": "37", "times": 3}], "worst_hazard": "HANDWASHING LAVATORIES AND SUPPLIES"}
 - next record: whether the health dept closed or placarded it (if so, DISQUALIFIED -- the regulator acted); otherwise the full inspection history and any illness complaints tied to it

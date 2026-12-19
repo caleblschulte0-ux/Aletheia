@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:46:12Z",
+  "generated_at": "2026-12-19T09:30:23Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 21,
-      "flagged": 1
+      "rows_scanned": 8,
+      "flagged": 0
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 40,
+  "candidate_count": 39,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -741,29 +741,6 @@
       "why_him": "a licensed professional's public prescribing record; target the FACILITY/clinic, records-based, never a patient",
       "next_record": "which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history",
       "data_year": "2023"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N761BV",
-      "summary": "N761BV (T210), owner N761BV LLC: non-scheduled aircraft 6000ft near FSD (13nm) -- seen 2 times (repeat; first 2026-11-08)",
-      "evidence": {
-        "tail": "N761BV",
-        "type": "T210",
-        "callsign": "N761BV",
-        "owner_operator": "N761BV LLC",
-        "squawk": "3225",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 6000.0,
-        "distance_from_fsd_nm": 13.1,
-        "times_seen": 2,
-        "first_seen": "2026-11-08"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
     },
     {
       "check": "sf_food_safety",
