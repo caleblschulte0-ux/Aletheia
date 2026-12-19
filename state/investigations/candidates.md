@@ -1,12 +1,12 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-12-18T19:55:27Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-12-19T00:46:12Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
 - source `epa_echo`: FAILED: The read operation timed out
 - source `cms_care_compare_nh`: ok, scanned 96 rows, 0 flagged
-- source `sky_watch`: ok, scanned 15 rows, 1 flagged
+- source `sky_watch`: ok, scanned 21 rows, 1 flagged
 - source `sf_food_safety`: ok, scanned 436 rows, 4 flagged
 
 ## 1. Welch, David  (cms_partd_opioids)
@@ -184,9 +184,9 @@ Generated 2026-12-18T19:55:27Z by the deterministic scanner. Each line is a QUES
 - evidence: {"npi": "1235195041", "specialty": "Family Practice", "antipsychotic_ge65_claims": 102, "antipsychotic_ge65_patients": 17, "claims_per_patient": 6.0, "avg_patient_age": 78.7, "address": "1115 E 20th St", "city": "Sioux Falls"}
 - next record: which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history
 
-## 36. N69743  (sky_watch)
-- N69743 (C310), owner HOWARD RICHARD J, THORSON KATHRYN M: non-scheduled aircraft 3650ft near FSD (7nm)
-- evidence: {"tail": "N69743", "type": "C310", "callsign": "N69743", "owner_operator": "HOWARD RICHARD J, THORSON KATHRYN M", "squawk": "0135", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 3650.0, "distance_from_fsd_nm": 6.9, "times_seen": 1, "first_seen": "2026-12-18"}
+## 36. N761BV  (sky_watch)
+- N761BV (T210), owner N761BV LLC: non-scheduled aircraft 6000ft near FSD (13nm) -- seen 2 times (repeat; first 2026-11-08)
+- evidence: {"tail": "N761BV", "type": "T210", "callsign": "N761BV", "owner_operator": "N761BV LLC", "squawk": "3225", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 6000.0, "distance_from_fsd_nm": 13.1, "times_seen": 2, "first_seen": "2026-11-08"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
 ## 37. KPOT  (sf_food_safety)
