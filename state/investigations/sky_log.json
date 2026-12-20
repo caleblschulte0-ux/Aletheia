@@ -20,6 +20,13 @@
     "owner_operator": "",
     "type": "B762"
   },
+  "58-0027": {
+    "count": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "owner_operator": "",
+    "type": "K35R"
+  },
   "94-00324": {
     "count": 1,
     "first_seen": "2026-11-09",
@@ -215,6 +222,13 @@
     "last_seen": "2026-11-10",
     "owner_operator": "",
     "type": "SR22"
+  },
+  "N3231W": {
+    "count": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "owner_operator": "DOUBLE F ENTERPRISE LLC",
+    "type": "PA32"
   },
   "N325B": {
     "count": 1,
@@ -586,6 +600,13 @@
     "last_seen": "2026-12-08",
     "owner_operator": "LARSON RICHARD W",
     "type": "C172"
+  },
+  "N91804": {
+    "count": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "owner_operator": "DREAU AIR LLC",
+    "type": "C182"
   },
   "N919SH": {
     "count": 4,
