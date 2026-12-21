@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:57:38Z",
+  "generated_at": "2026-12-21T21:11:53Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -18,7 +18,7 @@
     {
       "check": "epa_echo",
       "ok": false,
-      "error": "HTTP Error 502: Proxy Error",
+      "error": "HTTP Error 429: Too Many Requests",
       "flagged": 0
     },
     {
@@ -30,7 +30,7 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 5,
+      "rows_scanned": 16,
       "flagged": 0
     },
     {
