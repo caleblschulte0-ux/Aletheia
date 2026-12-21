@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:43:06Z",
+  "generated_at": "2026-12-21T05:50:37Z",
   "fleet_revision": 7,
   "owner": "caleblschulte0-ux",
   "source": "GitHubSource",
@@ -10,6 +10,16 @@
       "status": "active",
       "summary": "The fleet's single pane of truth: registry, pulse collector, interface, ChatGPT suggestion inbox.",
       "commits": [
+        {
+          "sha": "ae83accbe30c",
+          "date": "2026-12-21T00:32:49Z",
+          "message": "investigate: 2026-12-21T00:32Z"
+        },
+        {
+          "sha": "9ed74fa2b4d4",
+          "date": "2026-12-20T21:43:28Z",
+          "message": "pulse: 2026-12-20T21:43Z"
+        },
         {
           "sha": "8db217794cc2",
           "date": "2026-12-20T19:25:57Z",
@@ -24,30 +34,20 @@
           "sha": "bf353cf92f87",
           "date": "2026-12-20T12:42:40Z",
           "message": "investigate: 2026-12-20T12:42Z"
-        },
-        {
-          "sha": "08ce7836315b",
-          "date": "2026-12-20T12:32:24Z",
-          "message": "pulse: 2026-12-20T12:32Z"
-        },
-        {
-          "sha": "935d8bf13cf8",
-          "date": "2026-12-20T05:24:50Z",
-          "message": "investigate: 2026-12-20T05:24Z"
         }
       ],
       "commit": {
-        "sha": "8db217794cc2",
-        "date": "2026-12-20T19:25:57Z",
-        "message": "investigate: 2026-12-20T19:25Z"
+        "sha": "ae83accbe30c",
+        "date": "2026-12-21T00:32:49Z",
+        "message": "investigate: 2026-12-21T00:32Z"
       },
       "vitals": [],
       "workflows": {
         "pulse.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-20T12:32:28Z",
-          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/50625513718"
+          "updated_at": "2026-12-20T21:43:32Z",
+          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/50683837136"
         },
         "ci.yml": {
           "status": "completed",
@@ -59,7 +59,7 @@
       "state_files": {
         "state/pulse/latest.json": {
           "exists": true,
-          "bytes": 20797
+          "bytes": 20518
         }
       },
       "health": "green"
@@ -71,40 +71,40 @@
       "summary": "Multi-channel automated YouTube pipeline (trending, explainer, curiosity, third) with Claude brains, a fail-closed showrunner gate, and a daily ChatGPT media/authoring exchange.",
       "commits": [
         {
-          "sha": "761db6555b85",
-          "date": "2026-12-20T20:48:17Z",
-          "message": "claim: mailbox verdicts 2026-12-20T20:48Z [skip ci]"
+          "sha": "a85a99bfbf65",
+          "date": "2026-12-21T05:48:15Z",
+          "message": "claim: mailbox verdicts 2026-12-21T05:48Z [skip ci]"
         },
         {
-          "sha": "aa21a2c50983",
-          "date": "2026-12-20T20:43:11Z",
-          "message": "Twitch roundup: every part is a moment, and the planner is told where it gets loud (#856)"
+          "sha": "6709913b76e1",
+          "date": "2026-12-21T05:47:12Z",
+          "message": "Twitch roundup: an event keeps its day and is widened from 40 clips a streamer (#861)"
         },
         {
-          "sha": "8bd5e79f569b",
-          "date": "2026-12-20T20:36:52Z",
-          "message": "explainer: long-form log [skip ci]"
+          "sha": "6d21b61831ec",
+          "date": "2026-12-21T05:46:38Z",
+          "message": "sports: 2026-12-21 posted log + verdicts [skip ci]"
         },
         {
-          "sha": "c8aed22fdfe2",
-          "date": "2026-12-20T20:31:09Z",
-          "message": "third: analytics [skip ci]"
+          "sha": "10c29d73c670",
+          "date": "2026-12-21T05:31:08Z",
+          "message": "doctor: evidence pack + backlog 2026-12-21 [skip ci]"
         },
         {
-          "sha": "714fa2ace272",
-          "date": "2026-12-20T20:31:02Z",
-          "message": "third: update posted log + analytics [skip ci]"
+          "sha": "19df4da1d8cf",
+          "date": "2026-12-21T05:06:01Z",
+          "message": "Twitch roundup: a part that misses its moment is moved onto it (#860)"
         }
       ],
       "commit": {
-        "sha": "761db6555b85",
-        "date": "2026-12-20T20:48:17Z",
-        "message": "claim: mailbox verdicts 2026-12-20T20:48Z [skip ci]"
+        "sha": "a85a99bfbf65",
+        "date": "2026-12-21T05:48:15Z",
+        "message": "claim: mailbox verdicts 2026-12-21T05:48Z [skip ci]"
       },
       "vitals": [
         {
           "label": "trending posted",
-          "value": 700
+          "value": 703
         },
         {
           "label": "explainer posted",
@@ -129,8 +129,8 @@
         "exchange_phase_a.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-20T20:43:36Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50677514349"
+          "updated_at": "2026-12-21T05:47:39Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50737882823"
         },
         "exchange_phase_b.yml": {
           "status": "completed",
@@ -141,14 +141,14 @@
         "story_forge.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-20T20:36:06Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50676746413"
+          "updated_at": "2026-12-21T05:46:15Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50737715296"
         },
         "third.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-20T21:12:01Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50673435035"
+          "updated_at": "2026-12-21T04:47:39Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50724109179"
         },
         "explainer.yml": {
           "status": "completed",
@@ -159,20 +159,20 @@
         "retro.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-20T05:07:24Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50584224293"
+          "updated_at": "2026-12-21T05:45:18Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50737592500"
         },
         "doctor.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-20T10:45:32Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50615047245"
+          "updated_at": "2026-12-21T05:31:12Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50735795285"
         }
       },
       "state_files": {
         "state/posted_log.json": {
           "exists": true,
-          "bytes": 373112
+          "bytes": 375569
         },
         "state/explainer_posted_log.json": {
           "exists": true,
@@ -180,7 +180,7 @@
         },
         "state/third_posted_log.json": {
           "exists": true,
-          "bytes": 1267626
+          "bytes": 1268573
         },
         "state/curiosity_posted_log.json": {
           "exists": true,
@@ -188,7 +188,7 @@
         },
         "state/showrunner_verdicts.jsonl": {
           "exists": true,
-          "bytes": 7589284
+          "bytes": 7666871
         },
         "config/channel_registry.json": {
           "exists": true,
@@ -402,7 +402,7 @@
           "text": "Bring the platform up to date and confirm pnpm test, typecheck and build still pass (last verified 2026-08-06)"
         },
         "last_progress_at": "2026-08-06T02:51:23Z",
-        "days_quiet": 136,
+        "days_quiet": 137,
         "commits_7d": 0,
         "open_prs": [
           {
@@ -434,7 +434,7 @@
           "text": "Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business."
         },
         "hers": null,
-        "last_progress_at": "2026-12-20T19:25:57Z",
+        "last_progress_at": "2026-12-21T00:32:49Z",
         "days_quiet": 0,
         "commits_7d": 30,
         "open_prs": [
@@ -520,7 +520,7 @@
           "text": "Make the watchdog say which of the two likely causes a stall is (no trigger runs at all, or runs that fail) so the next stall names itself"
         },
         "last_progress_at": null,
-        "days_quiet": 26,
+        "days_quiet": 27,
         "quiet_at_least": true,
         "commits_7d": 0,
         "open_prs": [
@@ -537,14 +537,7 @@
     ],
     "evidence": []
   },
-  "transitions": [
-    {
-      "repo": "shorts_pipeline",
-      "github": "Shorts-pipeline",
-      "from": "red",
-      "to": "green"
-    }
-  ],
+  "transitions": [],
   "alerts": [],
   "plans": {
     "open": 6,

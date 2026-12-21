@@ -1,0 +1,609 @@
+{
+  "generated_at": "2026-12-21T05:50:37Z",
+  "fleet_revision": 7,
+  "owner": "caleblschulte0-ux",
+  "source": "GitHubSource",
+  "repos": {
+    "aletheia": {
+      "github": "Aletheia",
+      "role": "hub",
+      "status": "active",
+      "summary": "The fleet's single pane of truth: registry, pulse collector, interface, ChatGPT suggestion inbox.",
+      "commits": [
+        {
+          "sha": "ae83accbe30c",
+          "date": "2026-12-21T00:32:49Z",
+          "message": "investigate: 2026-12-21T00:32Z"
+        },
+        {
+          "sha": "9ed74fa2b4d4",
+          "date": "2026-12-20T21:43:28Z",
+          "message": "pulse: 2026-12-20T21:43Z"
+        },
+        {
+          "sha": "8db217794cc2",
+          "date": "2026-12-20T19:25:57Z",
+          "message": "investigate: 2026-12-20T19:25Z"
+        },
+        {
+          "sha": "9dbac9a007e9",
+          "date": "2026-12-20T15:55:24Z",
+          "message": "brief: 2026-12-20"
+        },
+        {
+          "sha": "bf353cf92f87",
+          "date": "2026-12-20T12:42:40Z",
+          "message": "investigate: 2026-12-20T12:42Z"
+        }
+      ],
+      "commit": {
+        "sha": "ae83accbe30c",
+        "date": "2026-12-21T00:32:49Z",
+        "message": "investigate: 2026-12-21T00:32Z"
+      },
+      "vitals": [],
+      "workflows": {
+        "pulse.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-20T21:43:32Z",
+          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/50683837136"
+        },
+        "ci.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-11-11T04:54:54Z",
+          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/42959484859"
+        }
+      },
+      "state_files": {
+        "state/pulse/latest.json": {
+          "exists": true,
+          "bytes": 20518
+        }
+      },
+      "health": "green"
+    },
+    "shorts_pipeline": {
+      "github": "Shorts-pipeline",
+      "role": "youtube-automation",
+      "status": "active",
+      "summary": "Multi-channel automated YouTube pipeline (trending, explainer, curiosity, third) with Claude brains, a fail-closed showrunner gate, and a daily ChatGPT media/authoring exchange.",
+      "commits": [
+        {
+          "sha": "a85a99bfbf65",
+          "date": "2026-12-21T05:48:15Z",
+          "message": "claim: mailbox verdicts 2026-12-21T05:48Z [skip ci]"
+        },
+        {
+          "sha": "6709913b76e1",
+          "date": "2026-12-21T05:47:12Z",
+          "message": "Twitch roundup: an event keeps its day and is widened from 40 clips a streamer (#861)"
+        },
+        {
+          "sha": "6d21b61831ec",
+          "date": "2026-12-21T05:46:38Z",
+          "message": "sports: 2026-12-21 posted log + verdicts [skip ci]"
+        },
+        {
+          "sha": "10c29d73c670",
+          "date": "2026-12-21T05:31:08Z",
+          "message": "doctor: evidence pack + backlog 2026-12-21 [skip ci]"
+        },
+        {
+          "sha": "19df4da1d8cf",
+          "date": "2026-12-21T05:06:01Z",
+          "message": "Twitch roundup: a part that misses its moment is moved onto it (#860)"
+        }
+      ],
+      "commit": {
+        "sha": "a85a99bfbf65",
+        "date": "2026-12-21T05:48:15Z",
+        "message": "claim: mailbox verdicts 2026-12-21T05:48Z [skip ci]"
+      },
+      "vitals": [
+        {
+          "label": "trending posted",
+          "value": 703
+        },
+        {
+          "label": "explainer posted",
+          "value": 438
+        },
+        {
+          "label": "third posted",
+          "error": "ValueError: state/third_posted_log.json is not a base64-encoded file"
+        },
+        {
+          "label": "curiosity posted",
+          "value": 1
+        }
+      ],
+      "workflows": {
+        "daily.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-20T12:20:38Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50623987083"
+        },
+        "exchange_phase_a.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-21T05:47:39Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50737882823"
+        },
+        "exchange_phase_b.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-20T18:40:40Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50664551815"
+        },
+        "story_forge.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-21T05:46:15Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50737715296"
+        },
+        "third.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-21T04:47:39Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50724109179"
+        },
+        "explainer.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-20T20:34:07Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50676526725"
+        },
+        "retro.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-21T05:45:18Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50737592500"
+        },
+        "doctor.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-21T05:31:12Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/50735795285"
+        }
+      },
+      "state_files": {
+        "state/posted_log.json": {
+          "exists": true,
+          "bytes": 375569
+        },
+        "state/explainer_posted_log.json": {
+          "exists": true,
+          "bytes": 287976
+        },
+        "state/third_posted_log.json": {
+          "exists": true,
+          "bytes": 1268573
+        },
+        "state/curiosity_posted_log.json": {
+          "exists": true,
+          "bytes": 273
+        },
+        "state/showrunner_verdicts.jsonl": {
+          "exists": true,
+          "bytes": 7666871
+        },
+        "config/channel_registry.json": {
+          "exists": true,
+          "bytes": 31824
+        }
+      },
+      "health": "green"
+    },
+    "schwab_trader": {
+      "github": "schwab-trader",
+      "role": "trading-bot",
+      "status": "active",
+      "summary": "Guardrailed paper-trading system. The SELL brain and executor watchdog are active; the subscription-backed BUY brain and trade executor are intentionally paused until the operator resumes them.",
+      "commits": [
+        {
+          "sha": "a7b6d4993d53",
+          "date": "2026-12-20T16:31:17Z",
+          "message": "backtest: weekly refresh [skip ci]"
+        },
+        {
+          "sha": "f0f747a21a28",
+          "date": "2026-12-19T01:04:48Z",
+          "message": "analyst: weekly review [skip ci]"
+        },
+        {
+          "sha": "2cc4150440ce",
+          "date": "2026-12-18T21:54:24Z",
+          "message": "bot: daily snapshot [skip ci]"
+        },
+        {
+          "sha": "574bd8b52ad7",
+          "date": "2026-12-18T18:05:13Z",
+          "message": "bot: daily snapshot [skip ci]"
+        },
+        {
+          "sha": "16482efd4f8d",
+          "date": "2026-12-17T22:28:31Z",
+          "message": "bot: daily snapshot [skip ci]"
+        }
+      ],
+      "commit": {
+        "sha": "a7b6d4993d53",
+        "date": "2026-12-20T16:31:17Z",
+        "message": "backtest: weekly refresh [skip ci]"
+      },
+      "vitals": [],
+      "private_vitals": [
+        "realized P&L",
+        "win rate",
+        "closed trades",
+        "open positions",
+        "cash"
+      ],
+      "workflows": {
+        "sell-brain.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-09-22T18:37:07Z",
+          "url": "https://github.com/caleblschulte0-ux/schwab-trader/actions/runs/35768128011"
+        },
+        "watchdog.yml": {
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-19T00:49:01Z",
+          "url": "https://github.com/caleblschulte0-ux/schwab-trader/actions/runs/50420777891"
+        }
+      },
+      "state_files": {
+        "signals/holdings.json": {
+          "exists": true,
+          "bytes": 1677
+        },
+        "signals/sim_account.json": {
+          "exists": true,
+          "bytes": 19970
+        },
+        "signals/performance.json": {
+          "exists": true,
+          "bytes": 4148
+        },
+        "reports/track_record.md": {
+          "exists": true,
+          "bytes": 5505
+        }
+      },
+      "health": "green"
+    },
+    "money_machine": {
+      "github": "Money_Machine",
+      "role": "product-ventures",
+      "status": "active",
+      "summary": "Product ventures monorepo. main holds only a README; the work lives on long-running branches (Barkly, the Open Range demo films, the holdco platform), each carried by a charter in plans/.",
+      "commits": [
+        {
+          "sha": "53c6507f6afe",
+          "date": "2026-08-05T19:11:54Z",
+          "message": "Initial commit"
+        }
+      ],
+      "commit": {
+        "sha": "53c6507f6afe",
+        "date": "2026-08-05T19:11:54Z",
+        "message": "Initial commit"
+      },
+      "vitals": [],
+      "workflows": {
+        "barkly-ci.yml": {
+          "error": "no finished run on main"
+        }
+      },
+      "state_files": {},
+      "health": "unknown"
+    },
+    "etsy_maker": {
+      "github": "etsy_maker",
+      "role": "unbuilt",
+      "status": "stub",
+      "summary": "Empty stub \u2014 nothing but a README. No behaviour to observe yet.",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "health": "dormant"
+    },
+    "fosstester": {
+      "github": "fosstester",
+      "role": "unbuilt",
+      "status": "stub",
+      "summary": "Empty stub \u2014 nothing but a README. No behaviour to observe yet.",
+      "commits": [
+        {
+          "sha": "41ea84afb060",
+          "date": "2026-06-03T15:08:19Z",
+          "message": "Initial commit"
+        }
+      ],
+      "commit": {
+        "sha": "41ea84afb060",
+        "date": "2026-06-03T15:08:19Z",
+        "message": "Initial commit"
+      },
+      "vitals": [],
+      "workflows": {},
+      "state_files": {},
+      "health": "dormant"
+    }
+  },
+  "projects": {
+    "items": [
+      {
+        "slug": "barkly",
+        "title": "Barkly",
+        "repo": "Money_Machine",
+        "base_branch": "claude/barkley-mvp-mobile-qbegtj",
+        "risk": "low",
+        "done": 0,
+        "total": 8,
+        "next": {
+          "n": 1,
+          "text": "Get Barkly CI green on the project branch: its 'Production dependency audit' step fails on every push",
+          "owner": "thea",
+          "state": "todo"
+        },
+        "yours": {
+          "n": 2,
+          "text": "Turn on GitHub Pages for Money_Machine (Settings, Pages, Source: GitHub Actions) so the playtest link goes live"
+        },
+        "hers": {
+          "n": 1,
+          "text": "Get Barkly CI green on the project branch: its 'Production dependency audit' step fails on every push"
+        },
+        "last_progress_at": "2026-09-23T14:39:43Z",
+        "days_quiet": 88,
+        "commits_7d": 0,
+        "open_prs": [
+          {
+            "number": 9,
+            "title": "Barkly CI: fix the high-severity finding failing Production dependency audit",
+            "head": "claude/thea-barkly-s1-24d6",
+            "draft": false,
+            "url": "https://github.com/caleblschulte0-ux/Money_Machine/pull/9",
+            "created_at": "2026-09-14T03:43:24Z"
+          },
+          {
+            "number": 5,
+            "title": "Barkly: premium dialogue surface polish",
+            "head": "chatgpt/barkly-dialogue-premium-20260830-0505",
+            "draft": true,
+            "url": "https://github.com/caleblschulte0-ux/Money_Machine/pull/5",
+            "created_at": "2026-08-30T10:07:09Z"
+          }
+        ]
+      },
+      {
+        "slug": "holdco-platform",
+        "title": "Holdco platform",
+        "repo": "Money_Machine",
+        "base_branch": "claude/ai-holdco-master-playbook-i5q80w",
+        "risk": "low",
+        "done": 0,
+        "total": 5,
+        "next": {
+          "n": 1,
+          "text": "Pick the one offer to test first and write it as one sentence in docs/NEXT_OFFER.md on the holdco branch (or tell any Claude session to)",
+          "owner": "caleb",
+          "state": "todo"
+        },
+        "yours": {
+          "n": 1,
+          "text": "Pick the one offer to test first and write it as one sentence in docs/NEXT_OFFER.md on the holdco branch (or tell any Claude session to)"
+        },
+        "hers": {
+          "n": 2,
+          "text": "Bring the platform up to date and confirm pnpm test, typecheck and build still pass (last verified 2026-08-06)"
+        },
+        "last_progress_at": "2026-08-06T02:51:23Z",
+        "days_quiet": 137,
+        "commits_7d": 0,
+        "open_prs": [
+          {
+            "number": 8,
+            "title": "holdco-platform#2: re-verify pnpm test, typecheck and build",
+            "head": "claude/thea-holdco-platform-s2-bdd5",
+            "draft": false,
+            "url": "https://github.com/caleblschulte0-ux/Money_Machine/pull/8",
+            "created_at": "2026-09-11T03:37:17Z"
+          }
+        ]
+      },
+      {
+        "slug": "instagram-auto-post-setup",
+        "title": "Instagram Auto Post Setup",
+        "repo": "Aletheia",
+        "base_branch": "live",
+        "risk": "high",
+        "done": 0,
+        "total": 4,
+        "next": {
+          "n": 1,
+          "text": "Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business.",
+          "owner": "caleb",
+          "state": "todo"
+        },
+        "yours": {
+          "n": 1,
+          "text": "Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business."
+        },
+        "hers": null,
+        "last_progress_at": "2026-12-21T00:32:49Z",
+        "days_quiet": 0,
+        "commits_7d": 30,
+        "open_prs": [
+          {
+            "number": 531,
+            "title": "Job hunt: new batches run between refills",
+            "head": "claude/batches-between-refills",
+            "draft": false,
+            "url": "https://github.com/caleblschulte0-ux/Aletheia/pull/531",
+            "created_at": "2026-10-23T21:37:02Z"
+          },
+          {
+            "number": 351,
+            "title": "Calendar times said either way, how long since, family visits, pets and more",
+            "head": "claude/sweep-seventy-two",
+            "draft": false,
+            "url": "https://github.com/caleblschulte0-ux/Aletheia/pull/351",
+            "created_at": "2026-10-09T00:03:18Z"
+          }
+        ]
+      },
+      {
+        "slug": "open-range-promo",
+        "title": "Open Range demo films",
+        "repo": "Money_Machine",
+        "base_branch": "claude/open-range-promo-video-4n7k7o",
+        "risk": "low",
+        "done": 0,
+        "total": 4,
+        "next": {
+          "n": 1,
+          "text": "Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open",
+          "owner": "thea",
+          "state": "todo"
+        },
+        "yours": null,
+        "hers": {
+          "n": 1,
+          "text": "Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open"
+        },
+        "last_progress_at": "2026-09-23T12:07:14Z",
+        "days_quiet": 88,
+        "commits_7d": 0,
+        "open_prs": [
+          {
+            "number": 11,
+            "title": "[THEA-REPAIR] Draft handoff/STATUS.md",
+            "head": "thea-repair/plan-open-range-promo-1-0eeccf",
+            "draft": false,
+            "url": "https://github.com/caleblschulte0-ux/Money_Machine/pull/11",
+            "created_at": "2026-09-18T17:16:55Z"
+          },
+          {
+            "number": 10,
+            "title": "open-range-promo#1: write the five-film slate status",
+            "head": "claude/thea-open-range-promo-s1-c75d",
+            "draft": false,
+            "url": "https://github.com/caleblschulte0-ux/Money_Machine/pull/10",
+            "created_at": "2026-09-17T03:41:47Z"
+          }
+        ]
+      },
+      {
+        "slug": "schwab-trader",
+        "title": "Schwab trader",
+        "repo": "schwab-trader",
+        "base_branch": "main",
+        "risk": "high",
+        "done": 0,
+        "total": 5,
+        "next": {
+          "n": 1,
+          "text": "Answer the sell approval waiting since June 26 (schwab-trader issue #5): comment approve, hold, or close it",
+          "owner": "caleb",
+          "state": "todo"
+        },
+        "yours": {
+          "n": 1,
+          "text": "Answer the sell approval waiting since June 26 (schwab-trader issue #5): comment approve, hold, or close it"
+        },
+        "hers": {
+          "n": 3,
+          "text": "Make the watchdog say which of the two likely causes a stall is (no trigger runs at all, or runs that fail) so the next stall names itself"
+        },
+        "last_progress_at": null,
+        "days_quiet": 27,
+        "quiet_at_least": true,
+        "commits_7d": 0,
+        "open_prs": [
+          {
+            "number": 16,
+            "title": "watchdog: name which of the two likely causes a stall is",
+            "head": "claude/thea-schwab-trader-s3-468a",
+            "draft": false,
+            "url": "https://github.com/caleblschulte0-ux/schwab-trader/pull/16",
+            "created_at": "2026-09-12T03:42:46Z"
+          }
+        ]
+      }
+    ],
+    "evidence": []
+  },
+  "transitions": [],
+  "alerts": [],
+  "plans": {
+    "open": 6,
+    "items": [
+      {
+        "slug": "barkly",
+        "title": "Barkly",
+        "done": 0,
+        "total": 8
+      },
+      {
+        "slug": "holdco-platform",
+        "title": "Holdco platform",
+        "done": 0,
+        "total": 5
+      },
+      {
+        "slug": "instagram-auto-post-setup",
+        "title": "Instagram Auto Post Setup",
+        "done": 0,
+        "total": 4
+      },
+      {
+        "slug": "light-up-the-wall",
+        "title": "Light up the wall",
+        "done": 3,
+        "total": 4
+      },
+      {
+        "slug": "open-range-promo",
+        "title": "Open Range demo films",
+        "done": 0,
+        "total": 4
+      },
+      {
+        "slug": "schwab-trader",
+        "title": "Schwab trader",
+        "done": 0,
+        "total": 5
+      }
+    ]
+  },
+  "tasks": {
+    "live": 3,
+    "by_status": {
+      "COMPLETED": 14,
+      "QUEUED": 3,
+      "CANCELLED": 1
+    },
+    "items": [
+      {
+        "id": "shorts-daily-authoring-outage",
+        "status": "QUEUED",
+        "description": "Shorts-pipeline daily.yml + third.yml red since 2026-08-14: nobody authors the day's packages. run_trending_daily refuses with 'validated production manifest is incomplete: found 0/6 packages in state/trending_packages/<date>' \u2014 the fail-closed gate working correctly on an upstream authoring outage (the Routine and the ChatGPT takeover are both producing nothing). Zero-upload days have driven the failure counter to 2, its auto-pause threshold. Fix belongs in Shorts-pipeline, on its own branch."
+      },
+      {
+        "id": "light-up-the-wall-s4",
+        "status": "QUEUED",
+        "description": "Point a ChatGPT scheduled task at state/pulse/briefing.md with the exchange/README.md contract"
+      },
+      {
+        "id": "verify-message-send",
+        "status": "QUEUED",
+        "description": "Verify or repair capability message.send",
+        "worker": "claude"
+      }
+    ]
+  }
+}
