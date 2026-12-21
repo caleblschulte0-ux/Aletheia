@@ -188,6 +188,13 @@
     "owner_operator": "D&K LLC",
     "type": "SR22"
   },
+  "N2745G": {
+    "count": 1,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "owner_operator": "KJ3 AIR LLC",
+    "type": "C414"
+  },
   "N2828X": {
     "count": 1,
     "first_seen": "2026-11-09",
@@ -595,9 +602,9 @@
     "type": "PC12"
   },
   "N9114Z": {
-    "count": 2,
+    "count": 3,
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-21",
     "owner_operator": "LARSON RICHARD W",
     "type": "C172"
   },
