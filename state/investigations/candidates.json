@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:32:49Z",
+  "generated_at": "2026-12-21T10:57:38Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -18,7 +18,7 @@
     {
       "check": "epa_echo",
       "ok": false,
-      "error": "HTTP Error 429: Too Many Requests",
+      "error": "HTTP Error 502: Proxy Error",
       "flagged": 0
     },
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 9,
-      "flagged": 2
+      "rows_scanned": 5,
+      "flagged": 0
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 41,
+  "candidate_count": 39,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -741,52 +741,6 @@
       "why_him": "a licensed professional's public prescribing record; target the FACILITY/clinic, records-based, never a patient",
       "next_record": "which nursing home(s) the prescriber serves (CMS Care Compare); that facility's antipsychotic rate and deficiency/complaint history",
       "data_year": "2023"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N9114Z",
-      "summary": "N9114Z (C172), owner LARSON RICHARD W: non-scheduled aircraft 2000ft near FSD (2nm) -- seen 3 times (repeat; first 2026-11-28)",
-      "evidence": {
-        "tail": "N9114Z",
-        "type": "C172",
-        "callsign": "N9114Z",
-        "owner_operator": "LARSON RICHARD W",
-        "squawk": "0332",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 2000.0,
-        "distance_from_fsd_nm": 2.2,
-        "times_seen": 3,
-        "first_seen": "2026-11-28"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "context",
-      "subject": "N2745G",
-      "summary": "N2745G (C414), owner KJ3 AIR LLC: non-scheduled aircraft 3100ft near FSD (5nm)",
-      "evidence": {
-        "tail": "N2745G",
-        "type": "C414",
-        "callsign": "N2745G",
-        "owner_operator": "KJ3 AIR LLC",
-        "squawk": "4563",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 3100.0,
-        "distance_from_fsd_nm": 5.0,
-        "times_seen": 1,
-        "first_seen": "2026-12-21"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
     },
     {
       "check": "sf_food_safety",
