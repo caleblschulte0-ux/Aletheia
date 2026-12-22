@@ -265,6 +265,13 @@
     "owner_operator": "CRITICAL CARE SERVICES INC DBA, LIFE LINK III",
     "type": "PC12"
   },
+  "N375TW": {
+    "count": 1,
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "owner_operator": "HALCYON AVIATION LLC",
+    "type": "H25B"
+  },
   "N3796C": {
     "count": 2,
     "first_seen": "2026-11-19",
