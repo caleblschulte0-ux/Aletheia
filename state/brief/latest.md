@@ -1,26 +1,26 @@
-# ☀️ Fleet brief — 2026-12-21
+# ☀️ Fleet brief — 2026-12-22
 
-**All quiet.** No faults anywhere in the fleet.
+**1 fault(s) need eyes:** `Shorts-pipeline`
 
 ## 🧭 Your one thing today
 Schwab trader: review and merge pull request #16, watchdog: name which of the two likely causes a stall is (https://github.com/caleblschulte0-ux/schwab-trader/pull/16)
 
 ## Projects
 - **Barkly** — 0/8 steps · last moved 89 days ago · Thea next: Get Barkly CI green on the project branch: its 'Production dependency audit' step fails on every push · yours next: Turn on GitHub Pages for Money_Machine (Settings, Pages, Source: GitHub Actions) so the playtest link goes live · 1 open builder pull request
-- **Holdco platform** — 0/5 steps · last moved 137 days ago · Thea next: Bring the platform up to date and confirm pnpm test, typecheck and build still pass (last verified 2026-08-06) · yours next: Pick the one offer to test first and write it as one sentence in docs/NEXT_OFFER.md on the holdco branch (or tell any Claude session to) · 1 open builder pull request
+- **Holdco platform** — 0/5 steps · last moved 138 days ago · Thea next: Bring the platform up to date and confirm pnpm test, typecheck and build still pass (last verified 2026-08-06) · yours next: Pick the one offer to test first and write it as one sentence in docs/NEXT_OFFER.md on the holdco branch (or tell any Claude session to) · 1 open builder pull request
 - **Instagram Auto Post Setup** — 0/4 steps · moved today · yours next: Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business.
-- **Open Range demo films** — 0/4 steps · last moved 89 days ago · Thea next: Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open · 1 open builder pull request
+- **Open Range demo films** — 0/4 steps · last moved 90 days ago · Thea next: Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open · 1 open builder pull request
 - **Schwab trader** — 0/5 steps · no real work in at least 27 days (only machine commits) · Thea next: Make the watchdog say which of the two likely causes a stall is (no trigger runs at all, or runs that fail) so the next stall names itself · yours next: Answer the sell approval waiting since June 26 (schwab-trader issue #5): comment approve, hold, or close it · 1 open builder pull request
 
 ## Aletheia — OPERATIONAL
-- last commit `ea1ce09cd555`: investigate: 2026-12-21T10:57Z
+- last commit `4a5cfe79bfdf`: investigate: 2026-12-22T10:33Z
 
-## Shorts-pipeline — OPERATIONAL
-- trending posted 703 (+3) · explainer posted 438 · curiosity posted 1
-- last commit `d74dc5c7c42e`: watchdog: chatgpt task verdicts 20261221 [skip ci]
+## Shorts-pipeline — FAULT
+- trending posted 706 (+3) · explainer posted 439 (+1) · curiosity posted 1
+- last commit `34836399a3b9`: claim: mailbox verdicts 2026-12-22T13:48Z [skip ci]
 
 ## schwab-trader — OPERATIONAL
-- last commit `a7b6d4993d53`: backtest: weekly refresh [skip ci]
+- last commit `32a6501af9b4`: bot: daily snapshot [skip ci]
 
 ## Money_Machine — NO TELEMETRY
 - last commit `53c6507f6afe`: Initial commit
@@ -42,8 +42,8 @@ Schwab trader: review and merge pull request #16, watchdog: name which of the tw
 Rule with `python -m aletheia.suggestions list --state new`.
 
 ## Last 24h in the journal
-- `21:43` [recovery] repo:shorts_pipeline: health red -> green
-- `21:43` [recovery] sentinel: fleet recovered — alert issue closed
+- `00:45` [alert] repo:shorts_pipeline: health green -> red
+- `00:45` [alert] sentinel: alert issue opened — Shorts-pipeline
 
 ---
-pulse `2026-12-21T15:40:48Z` · registry rev 7 · composed by `aletheia.brief`
+pulse `2026-12-22T14:15:24Z` · registry rev 7 · composed by `aletheia.brief`
