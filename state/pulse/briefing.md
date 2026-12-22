@@ -1,32 +1,32 @@
 # Fleet briefing
 
-Generated 2026-12-22T14:15:24Z from fleet registry rev 7 via GitHubSource.
+Generated 2026-12-22T23:14:29Z from fleet registry rev 7 via GitHubSource.
 
 ## 🟢 `Aletheia` — hub (active)
 
 The fleet's single pane of truth: registry, pulse collector, interface, ChatGPT suggestion inbox.
 
-Last commit `4a5cfe79bfdf` at 2026-12-22T10:33:41Z: investigate: 2026-12-22T10:33Z
+Last commit `4cbbb347b12a` at 2026-12-22T19:31:36Z: investigate: 2026-12-22T19:31Z
 
 Watched workflows:
-- `pulse.yml`: success at 2026-12-22T00:45:10Z
+- `pulse.yml`: success at 2026-12-22T14:15:54Z
 - `ci.yml`: success at 2026-11-11T04:54:54Z
 
 ## 🔴 `Shorts-pipeline` — youtube-automation (active)
 
 Multi-channel automated YouTube pipeline (trending, explainer, curiosity, third) with Claude brains, a fail-closed showrunner gate, and a daily ChatGPT media/authoring exchange.
 
-Last commit `34836399a3b9` at 2026-12-22T13:48:38Z: claim: mailbox verdicts 2026-12-22T13:48Z [skip ci]
+Last commit `73ca8cdd1ef4` at 2026-12-22T22:48:18Z: claim: mailbox verdicts 2026-12-22T22:48Z [skip ci]
 
 Vitals — trending posted: 706 · explainer posted: 439 · third posted: unreadable (ValueError: state/third_posted_log.json is not a base64-encoded file) · curiosity posted: 1
 
 Watched workflows:
 - `daily.yml`: success at 2026-12-22T12:50:33Z
-- `exchange_phase_a.yml`: success at 2026-12-22T10:01:32Z
-- `exchange_phase_b.yml`: success at 2026-12-22T13:46:21Z
-- `story_forge.yml`: success at 2026-12-22T12:48:38Z
-- `third.yml`: failure at 2026-12-22T12:54:05Z
-- `explainer.yml`: success at 2026-12-22T14:01:20Z
+- `exchange_phase_a.yml`: skipped at 2026-12-22T20:16:37Z
+- `exchange_phase_b.yml`: success at 2026-12-22T20:28:28Z
+- `story_forge.yml`: success at 2026-12-22T22:09:08Z
+- `third.yml`: failure at 2026-12-22T20:57:16Z
+- `explainer.yml`: success at 2026-12-22T21:55:18Z
 - `retro.yml`: success at 2026-12-22T06:46:44Z
 - `doctor.yml`: success at 2026-12-22T12:37:10Z
 
@@ -34,7 +34,7 @@ Watched workflows:
 
 Guardrailed paper-trading system. The SELL brain and executor watchdog are active; the subscription-backed BUY brain and trade executor are intentionally paused until the operator resumes them.
 
-Last commit `32a6501af9b4` at 2026-12-21T21:39:27Z: bot: daily snapshot [skip ci]
+Last commit `19dbb1750e5d` at 2026-12-22T19:54:46Z: bot: daily snapshot [skip ci]
 Vitals withheld (5, on his own screen): realized P&L, win rate, closed trades, open positions, cash
 
 Watched workflows:
@@ -66,7 +66,7 @@ Last commit `41ea84afb060` at 2026-06-03T15:08:19Z: Initial commit
 
 - **Barkly** (`Money_Machine` @ `claude/barkley-mvp-mobile-qbegtj`, low risk): 0/8 steps; last human or builder commit 2026-09-23T14:39:43Z; next step 1 (thea): Get Barkly CI green on the project branch: its 'Production dependency audit' step fails on every push
 - **Holdco platform** (`Money_Machine` @ `claude/ai-holdco-master-playbook-i5q80w`, low risk): 0/5 steps; last human or builder commit 2026-08-06T02:51:23Z; next step 1 (caleb): Pick the one offer to test first and write it as one sentence in docs/NEXT_OFFER.md on the holdco branch (or tell any Claude session to)
-- **Instagram Auto Post Setup** (`Aletheia` @ `live`, high risk): 0/4 steps; last human or builder commit 2026-12-22T10:33:41Z; next step 1 (caleb): Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business.
+- **Instagram Auto Post Setup** (`Aletheia` @ `live`, high risk): 0/4 steps; last human or builder commit 2026-12-22T19:31:36Z; next step 1 (caleb): Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business.
 - **Open Range demo films** (`Money_Machine` @ `claude/open-range-promo-video-4n7k7o`, low risk): 0/4 steps; last human or builder commit 2026-09-23T12:07:14Z; next step 1 (thea): Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open
 - **Schwab trader** (`schwab-trader` @ `main`, high risk): 0/5 steps; last human or builder commit never; next step 1 (caleb): Answer the sell approval waiting since June 26 (schwab-trader issue #5): comment approve, hold, or close it
 
