@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:11:05Z",
+  "generated_at": "2026-12-23T13:58:07Z",
   "fleet_revision": 7,
   "owner": "caleblschulte0-ux",
   "source": "GitHubSource",
@@ -10,6 +10,16 @@
       "status": "active",
       "summary": "The fleet's single pane of truth: registry, pulse collector, interface, ChatGPT suggestion inbox.",
       "commits": [
+        {
+          "sha": "240f57989202",
+          "date": "2026-12-23T10:34:32Z",
+          "message": "investigate: 2026-12-23T10:34Z"
+        },
+        {
+          "sha": "2699dd5ff3d9",
+          "date": "2026-12-23T06:11:23Z",
+          "message": "pulse: 2026-12-23T06:11Z"
+        },
         {
           "sha": "4ec988da23d4",
           "date": "2026-12-23T01:31:06Z",
@@ -24,30 +34,20 @@
           "sha": "4cbbb347b12a",
           "date": "2026-12-22T19:31:36Z",
           "message": "investigate: 2026-12-22T19:31Z"
-        },
-        {
-          "sha": "277afdca3ebc",
-          "date": "2026-12-22T17:48:33Z",
-          "message": "brief: 2026-12-22"
-        },
-        {
-          "sha": "a77c569d0f3c",
-          "date": "2026-12-22T14:15:49Z",
-          "message": "pulse: 2026-12-22T14:15Z"
         }
       ],
       "commit": {
-        "sha": "4ec988da23d4",
-        "date": "2026-12-23T01:31:06Z",
-        "message": "investigate: 2026-12-23T01:31Z"
+        "sha": "240f57989202",
+        "date": "2026-12-23T10:34:32Z",
+        "message": "investigate: 2026-12-23T10:34Z"
       },
       "vitals": [],
       "workflows": {
         "pulse.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-22T23:14:52Z",
-          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/51195221499"
+          "updated_at": "2026-12-23T06:11:27Z",
+          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/51263212273"
         },
         "ci.yml": {
           "status": "completed",
@@ -59,7 +59,7 @@
       "state_files": {
         "state/pulse/latest.json": {
           "exists": true,
-          "bytes": 20781
+          "bytes": 20805
         }
       },
       "health": "green"
@@ -71,40 +71,40 @@
       "summary": "Multi-channel automated YouTube pipeline (trending, explainer, curiosity, third) with Claude brains, a fail-closed showrunner gate, and a daily ChatGPT media/authoring exchange.",
       "commits": [
         {
-          "sha": "080e285384c3",
-          "date": "2026-12-23T05:48:08Z",
-          "message": "claim: mailbox verdicts 2026-12-23T05:48Z [skip ci]"
+          "sha": "e288d15bdded",
+          "date": "2026-12-23T13:49:00Z",
+          "message": "trending: posted chris_simms_tells_mike_florio_to_shut_up [skip ci]"
         },
         {
-          "sha": "400a693fdeb7",
-          "date": "2026-12-23T05:31:06Z",
-          "message": "doctor: evidence pack + backlog 2026-12-23 [skip ci]"
+          "sha": "dd691be4a3a3",
+          "date": "2026-12-23T13:48:52Z",
+          "message": "trending: claim upload slot chris_simms_tells_mike_florio_to_shut_up [skip ci]"
         },
         {
-          "sha": "25e151301f94",
-          "date": "2026-12-23T04:48:47Z",
-          "message": "claim: mailbox verdicts 2026-12-23T04:48Z [skip ci]"
+          "sha": "a346a6c72279",
+          "date": "2026-12-23T13:47:55Z",
+          "message": "claim: mailbox verdicts 2026-12-23T13:47Z [skip ci]"
         },
         {
-          "sha": "5daa8ac445fa",
-          "date": "2026-12-23T04:48:42Z",
-          "message": "sports: 2026-12-23 posted log + verdicts [skip ci]"
+          "sha": "27ba1be71f3a",
+          "date": "2026-12-23T13:31:26Z",
+          "message": "watchdog: chatgpt task verdicts 20261223 [skip ci]"
         },
         {
-          "sha": "d09b31e31b58",
-          "date": "2026-12-23T03:48:04Z",
-          "message": "claim: mailbox verdicts 2026-12-23T03:48Z [skip ci]"
+          "sha": "57269efe7bb7",
+          "date": "2026-12-23T13:31:12Z",
+          "message": "deadman: repaired 2026-12-23 [skip ci]"
         }
       ],
       "commit": {
-        "sha": "080e285384c3",
-        "date": "2026-12-23T05:48:08Z",
-        "message": "claim: mailbox verdicts 2026-12-23T05:48Z [skip ci]"
+        "sha": "e288d15bdded",
+        "date": "2026-12-23T13:49:00Z",
+        "message": "trending: posted chris_simms_tells_mike_florio_to_shut_up [skip ci]"
       },
       "vitals": [
         {
           "label": "trending posted",
-          "value": 706
+          "value": 708
         },
         {
           "label": "explainer posted",
@@ -122,40 +122,40 @@
       "workflows": {
         "daily.yml": {
           "status": "completed",
-          "conclusion": "success",
-          "updated_at": "2026-12-22T12:50:33Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51056202165"
+          "conclusion": "cancelled",
+          "updated_at": "2026-12-23T12:16:20Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51329919615",
+          "said": "Canceling since a higher priority waiting request for daily-shorts exists"
         },
         "exchange_phase_a.yml": {
           "status": "completed",
-          "conclusion": "skipped",
-          "updated_at": "2026-12-22T20:16:37Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51159455045"
+          "conclusion": "success",
+          "updated_at": "2026-12-23T10:01:35Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51304195291"
         },
         "exchange_phase_b.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-22T20:28:28Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51161863443"
+          "updated_at": "2026-12-23T13:46:09Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51347421244"
         },
         "story_forge.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-23T05:46:11Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51259217476"
+          "updated_at": "2026-12-23T12:27:28Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51332044992"
         },
         "third.yml": {
           "status": "completed",
-          "conclusion": "failure",
-          "updated_at": "2026-12-22T23:52:14Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51201453475",
-          "said": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830, actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-py"
+          "conclusion": "skipped",
+          "updated_at": "2026-12-23T12:16:24Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51329963149"
         },
         "explainer.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-22T21:55:18Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51179842769"
+          "updated_at": "2026-12-23T09:07:13Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51293902300"
         },
         "retro.yml": {
           "status": "completed",
@@ -166,14 +166,14 @@
         "doctor.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-23T05:31:10Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51256872485"
+          "updated_at": "2026-12-23T12:13:54Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/51329419227"
         }
       },
       "state_files": {
         "state/posted_log.json": {
           "exists": true,
-          "bytes": 378052
+          "bytes": 379682
         },
         "state/explainer_posted_log.json": {
           "exists": true,
@@ -181,7 +181,7 @@
         },
         "state/third_posted_log.json": {
           "exists": true,
-          "bytes": 1298972
+          "bytes": 1304424
         },
         "state/curiosity_posted_log.json": {
           "exists": true,
@@ -189,7 +189,7 @@
         },
         "state/showrunner_verdicts.jsonl": {
           "exists": true,
-          "bytes": 7840242
+          "bytes": 7871879
         },
         "config/channel_registry.json": {
           "exists": true,
@@ -435,7 +435,7 @@
           "text": "Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business."
         },
         "hers": null,
-        "last_progress_at": "2026-12-23T01:31:06Z",
+        "last_progress_at": "2026-12-23T10:34:32Z",
         "days_quiet": 0,
         "commits_7d": 30,
         "open_prs": [
@@ -477,7 +477,7 @@
           "text": "Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open"
         },
         "last_progress_at": "2026-09-23T12:07:14Z",
-        "days_quiet": 90,
+        "days_quiet": 91,
         "commits_7d": 0,
         "open_prs": [
           {
@@ -545,7 +545,7 @@
       "github": "Shorts-pipeline",
       "health": "red",
       "failing": [
-        "third.yml"
+        "daily.yml"
       ]
     }
   ],
