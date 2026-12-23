@@ -210,9 +210,9 @@
     "type": "C177"
   },
   "N285KT": {
-    "count": 1,
+    "count": 2,
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-12-23",
     "owner_operator": "BLINK AVIATION LLC",
     "type": "PC12"
   },
@@ -637,9 +637,9 @@
     "type": "C182"
   },
   "N919SH": {
-    "count": 4,
+    "count": 5,
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-23",
     "owner_operator": "AIRBUS HELICOPTERS INC",
     "type": "EC45"
   },
