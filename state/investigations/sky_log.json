@@ -461,6 +461,13 @@
     "owner_operator": "MMP AIRFLIGHT LLC",
     "type": "C25C"
   },
+  "N725UW": {
+    "count": 1,
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "owner_operator": "UMB BANK NA TRUSTEE",
+    "type": "A319"
+  },
   "N7278X": {
     "count": 1,
     "first_seen": "2026-11-08",

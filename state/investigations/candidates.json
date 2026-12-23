@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:31:06Z",
+  "generated_at": "2026-12-23T10:34:32Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 14,
-      "flagged": 2
+      "rows_scanned": 10,
+      "flagged": 1
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 47,
+  "candidate_count": 46,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -906,45 +906,22 @@
     },
     {
       "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N863SP",
-      "summary": "N863SP (C172), owner LEGACY AVIATION LLC: non-scheduled aircraft 4200ft near FSD (8nm) -- seen 2 times (repeat; first 2026-12-17)",
+      "kind": "context",
+      "subject": "N725UW",
+      "summary": "N725UW (A319), owner UMB BANK NA TRUSTEE: non-scheduled aircraft on the ground at FSD (0nm)",
       "evidence": {
-        "tail": "N863SP",
-        "type": "C172",
-        "callsign": "N863SP",
-        "owner_operator": "LEGACY AVIATION LLC",
-        "squawk": "4566",
+        "tail": "N725UW",
+        "type": "A319",
+        "callsign": "N725UW",
+        "owner_operator": "UMB BANK NA TRUSTEE",
+        "squawk": "0563",
         "military": false,
         "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 4200.0,
-        "distance_from_fsd_nm": 8.0,
-        "times_seen": 2,
-        "first_seen": "2026-12-17"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "anomaly",
-      "subject": "N4575X",
-      "summary": "N4575X (P28A), owner PAR MAR BLUFFS LLC: non-scheduled aircraft 2975ft near FSD (3nm) -- seen 2 times (repeat; first 2026-12-17)",
-      "evidence": {
-        "tail": "N4575X",
-        "type": "P28A",
-        "callsign": "N4575X",
-        "owner_operator": "PAR MAR BLUFFS LLC",
-        "squawk": "0144",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 2975.0,
-        "distance_from_fsd_nm": 3.0,
-        "times_seen": 2,
-        "first_seen": "2026-12-17"
+        "on_ground": true,
+        "altitude_ft": null,
+        "distance_from_fsd_nm": 0.4,
+        "times_seen": 1,
+        "first_seen": "2026-12-23"
       },
       "source": "ADS-B (adsb.fi) + FAA registry",
       "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
