@@ -1,12 +1,12 @@
 # Investigations candidates - SIOUX FALLS, SD
 
-Generated 2026-12-26T17:47:01Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
+Generated 2026-12-26T22:12:02Z by the deterministic scanner. Each line is a QUESTION for the engine, not a conclusion.
 
 - source `cms_partd`: ok, scanned 1742 rows, 35 flagged
 - source `fda_recalls`: ok, scanned 24 rows, 0 flagged
 - source `epa_echo`: ok, scanned 13314 rows, 6 flagged
 - source `cms_care_compare_nh`: ok, scanned 96 rows, 0 flagged
-- source `sky_watch`: ok, scanned 37 rows, 3 flagged
+- source `sky_watch`: ok, scanned 22 rows, 3 flagged
 - source `sf_food_safety`: ok, scanned 436 rows, 4 flagged
 
 ## 1. Welch, David  (cms_partd_opioids)
@@ -214,19 +214,19 @@ Generated 2026-12-26T17:47:01Z by the deterministic scanner. Each line is a QUES
 - evidence: {"registry_id": "110000427823", "significant_noncomplier": false, "formal_actions": 1, "total_penalties": 0.0, "quarters_with_noncompliance": "2", "compliance": {"overall": "No Violation Identified", "air_caa": "No Violation Identified", "water_cwa": "No Violation Identified", "waste_rcra": "No Violation Identified", "drinking_sdwa": ""}, "industry": "2011: Meat Packing Plants, 2013: Sausages And Other Prepared Meats", "last_inspection": "08/20/2026", "address": "1400 NORTH WEBER AVENUE", "city": "SIOUX FALLS"}
 - next record: what it emits/discharges and who lives nearby; is the violation uncovered locally; a repeat pattern vs one-off
 
-## 42. N490HP  (sky_watch)
-- N490HP (BE33), owner BREIT SKY AVIATION LLC: non-scheduled aircraft 3300ft near FSD (14nm)
-- evidence: {"tail": "N490HP", "type": "BE33", "callsign": "N490HP", "owner_operator": "BREIT SKY AVIATION LLC", "squawk": "0154", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 3300.0, "distance_from_fsd_nm": 14.2, "times_seen": 1, "first_seen": "2026-12-26"}
+## 42. N47442  (sky_watch)
+- N47442 (P28R), owner REGISTRATION PENDING: non-scheduled aircraft 3250ft near FSD (8nm)
+- evidence: {"tail": "N47442", "type": "P28R", "callsign": "N47442", "owner_operator": "REGISTRATION PENDING", "squawk": "1200", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 3250.0, "distance_from_fsd_nm": 8.2, "times_seen": 1, "first_seen": "2026-12-26"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
-## 43. N93777  (sky_watch)
-- N93777 (C185), owner ARBACH ENTERPRISES INC: non-scheduled aircraft 1375ft near FSD (8nm)
-- evidence: {"tail": "N93777", "type": "C185", "callsign": "N93777", "owner_operator": "ARBACH ENTERPRISES INC", "squawk": "1200", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 1375.0, "distance_from_fsd_nm": 7.7, "times_seen": 1, "first_seen": "2026-12-26"}
+## 43. N420ZZ  (sky_watch)
+- N420ZZ (C750), owner BLACKBAY INVESTMENTS LLC: non-scheduled aircraft 2100ft near FSD (1nm)
+- evidence: {"tail": "N420ZZ", "type": "C750", "callsign": "N420ZZ", "owner_operator": "BLACKBAY INVESTMENTS LLC", "squawk": "4532", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 2100.0, "distance_from_fsd_nm": 1.1, "times_seen": 1, "first_seen": "2026-12-26"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
-## 44. N35504  (sky_watch)
-- N35504 (C77R), owner AIR AMERICA LLC: non-scheduled aircraft 2675ft near FSD (2nm)
-- evidence: {"tail": "N35504", "type": "C77R", "callsign": "N35504", "owner_operator": "AIR AMERICA LLC", "squawk": "0147", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 2675.0, "distance_from_fsd_nm": 1.7, "times_seen": 1, "first_seen": "2026-12-26"}
+## 44. N15MP  (sky_watch)
+- N15MP (C56X), owner MKAM AVIATION LLC: non-scheduled aircraft 3750ft near FSD (9nm)
+- evidence: {"tail": "N15MP", "type": "C56X", "callsign": "N15MP", "owner_operator": "MKAM AVIATION LLC", "squawk": "4233", "military": false, "foreign_registration": false, "on_ground": false, "altitude_ft": 3750.0, "distance_from_fsd_nm": 9.5, "times_seen": 1, "first_seen": "2026-12-26"}
 - next record: FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back
 
 ## 45. KPOT  (sf_food_safety)

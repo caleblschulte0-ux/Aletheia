@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:47:01Z",
+  "generated_at": "2026-12-26T22:12:02Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,7 +30,7 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 37,
+      "rows_scanned": 22,
       "flagged": 3
     },
     {
@@ -907,42 +907,19 @@
     {
       "check": "sky_watch",
       "kind": "context",
-      "subject": "N490HP",
-      "summary": "N490HP (BE33), owner BREIT SKY AVIATION LLC: non-scheduled aircraft 3300ft near FSD (14nm)",
+      "subject": "N47442",
+      "summary": "N47442 (P28R), owner REGISTRATION PENDING: non-scheduled aircraft 3250ft near FSD (8nm)",
       "evidence": {
-        "tail": "N490HP",
-        "type": "BE33",
-        "callsign": "N490HP",
-        "owner_operator": "BREIT SKY AVIATION LLC",
-        "squawk": "0154",
-        "military": false,
-        "foreign_registration": false,
-        "on_ground": false,
-        "altitude_ft": 3300.0,
-        "distance_from_fsd_nm": 14.2,
-        "times_seen": 1,
-        "first_seen": "2026-12-26"
-      },
-      "source": "ADS-B (adsb.fi) + FAA registry",
-      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
-      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
-    },
-    {
-      "check": "sky_watch",
-      "kind": "context",
-      "subject": "N93777",
-      "summary": "N93777 (C185), owner ARBACH ENTERPRISES INC: non-scheduled aircraft 1375ft near FSD (8nm)",
-      "evidence": {
-        "tail": "N93777",
-        "type": "C185",
-        "callsign": "N93777",
-        "owner_operator": "ARBACH ENTERPRISES INC",
+        "tail": "N47442",
+        "type": "P28R",
+        "callsign": "N47442",
+        "owner_operator": "REGISTRATION PENDING",
         "squawk": "1200",
         "military": false,
         "foreign_registration": false,
         "on_ground": false,
-        "altitude_ft": 1375.0,
-        "distance_from_fsd_nm": 7.7,
+        "altitude_ft": 3250.0,
+        "distance_from_fsd_nm": 8.2,
         "times_seen": 1,
         "first_seen": "2026-12-26"
       },
@@ -953,19 +930,42 @@
     {
       "check": "sky_watch",
       "kind": "context",
-      "subject": "N35504",
-      "summary": "N35504 (C77R), owner AIR AMERICA LLC: non-scheduled aircraft 2675ft near FSD (2nm)",
+      "subject": "N420ZZ",
+      "summary": "N420ZZ (C750), owner BLACKBAY INVESTMENTS LLC: non-scheduled aircraft 2100ft near FSD (1nm)",
       "evidence": {
-        "tail": "N35504",
-        "type": "C77R",
-        "callsign": "N35504",
-        "owner_operator": "AIR AMERICA LLC",
-        "squawk": "0147",
+        "tail": "N420ZZ",
+        "type": "C750",
+        "callsign": "N420ZZ",
+        "owner_operator": "BLACKBAY INVESTMENTS LLC",
+        "squawk": "4532",
         "military": false,
         "foreign_registration": false,
         "on_ground": false,
-        "altitude_ft": 2675.0,
-        "distance_from_fsd_nm": 1.7,
+        "altitude_ft": 2100.0,
+        "distance_from_fsd_nm": 1.1,
+        "times_seen": 1,
+        "first_seen": "2026-12-26"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "context",
+      "subject": "N15MP",
+      "summary": "N15MP (C56X), owner MKAM AVIATION LLC: non-scheduled aircraft 3750ft near FSD (9nm)",
+      "evidence": {
+        "tail": "N15MP",
+        "type": "C56X",
+        "callsign": "N15MP",
+        "owner_operator": "MKAM AVIATION LLC",
+        "squawk": "4233",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 3750.0,
+        "distance_from_fsd_nm": 9.5,
         "times_seen": 1,
         "first_seen": "2026-12-26"
       },

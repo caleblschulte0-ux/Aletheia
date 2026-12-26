@@ -111,6 +111,13 @@
     "owner_operator": "BEECH TRANSPORTATION INC",
     "type": "BE20"
   },
+  "N15MP": {
+    "count": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "owner_operator": "MKAM AVIATION LLC",
+    "type": "C56X"
+  },
   "N1648A": {
     "count": 1,
     "first_seen": "2026-11-14",
@@ -314,6 +321,13 @@
     "owner_operator": "FIRST PREMIER CORP",
     "type": "F900"
   },
+  "N420ZZ": {
+    "count": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "owner_operator": "BLACKBAY INVESTMENTS LLC",
+    "type": "C750"
+  },
   "N42GG": {
     "count": 1,
     "first_seen": "2026-11-25",
@@ -341,6 +355,13 @@
     "last_seen": "2026-12-23",
     "owner_operator": "PAR MAR BLUFFS LLC",
     "type": "P28A"
+  },
+  "N47442": {
+    "count": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "owner_operator": "REGISTRATION PENDING",
+    "type": "P28R"
   },
   "N486CA": {
     "count": 1,
