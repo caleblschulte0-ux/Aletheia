@@ -258,6 +258,13 @@
     "owner_operator": "BILLION AIR LLC",
     "type": "CL35"
   },
+  "N35504": {
+    "count": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "owner_operator": "AIR AMERICA LLC",
+    "type": "C77R"
+  },
   "N355TF": {
     "count": 1,
     "first_seen": "2026-12-15",
@@ -341,6 +348,13 @@
     "last_seen": "2026-12-07",
     "owner_operator": "CIVIL AIR PATROL",
     "type": "C182"
+  },
+  "N490HP": {
+    "count": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "owner_operator": "BREIT SKY AVIATION LLC",
+    "type": "BE33"
   },
   "N508FR": {
     "count": 1,
@@ -642,6 +656,13 @@
     "last_seen": "2026-12-23",
     "owner_operator": "AIRBUS HELICOPTERS INC",
     "type": "EC45"
+  },
+  "N93777": {
+    "count": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "owner_operator": "ARBACH ENTERPRISES INC",
+    "type": "C185"
   },
   "N9583Y": {
     "count": 1,

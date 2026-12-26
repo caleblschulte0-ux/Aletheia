@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:25:23Z",
+  "generated_at": "2026-12-26T17:47:01Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,8 +30,8 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 6,
-      "flagged": 0
+      "rows_scanned": 37,
+      "flagged": 3
     },
     {
       "check": "sf_food_safety",
@@ -40,7 +40,7 @@
       "flagged": 4
     }
   ],
-  "candidate_count": 45,
+  "candidate_count": 48,
   "candidates": [
     {
       "check": "cms_partd_opioids",
@@ -903,6 +903,75 @@
       "source": "EPA ECHO (enforcement & compliance)",
       "why_him": "a facility's public environmental-compliance record; target the BUSINESS, records-based",
       "next_record": "what it emits/discharges and who lives nearby; is the violation uncovered locally; a repeat pattern vs one-off"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "context",
+      "subject": "N490HP",
+      "summary": "N490HP (BE33), owner BREIT SKY AVIATION LLC: non-scheduled aircraft 3300ft near FSD (14nm)",
+      "evidence": {
+        "tail": "N490HP",
+        "type": "BE33",
+        "callsign": "N490HP",
+        "owner_operator": "BREIT SKY AVIATION LLC",
+        "squawk": "0154",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 3300.0,
+        "distance_from_fsd_nm": 14.2,
+        "times_seen": 1,
+        "first_seen": "2026-12-26"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "context",
+      "subject": "N93777",
+      "summary": "N93777 (C185), owner ARBACH ENTERPRISES INC: non-scheduled aircraft 1375ft near FSD (8nm)",
+      "evidence": {
+        "tail": "N93777",
+        "type": "C185",
+        "callsign": "N93777",
+        "owner_operator": "ARBACH ENTERPRISES INC",
+        "squawk": "1200",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 1375.0,
+        "distance_from_fsd_nm": 7.7,
+        "times_seen": 1,
+        "first_seen": "2026-12-26"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
+    },
+    {
+      "check": "sky_watch",
+      "kind": "context",
+      "subject": "N35504",
+      "summary": "N35504 (C77R), owner AIR AMERICA LLC: non-scheduled aircraft 2675ft near FSD (2nm)",
+      "evidence": {
+        "tail": "N35504",
+        "type": "C77R",
+        "callsign": "N35504",
+        "owner_operator": "AIR AMERICA LLC",
+        "squawk": "0147",
+        "military": false,
+        "foreign_registration": false,
+        "on_ground": false,
+        "altitude_ft": 2675.0,
+        "distance_from_fsd_nm": 1.7,
+        "times_seen": 1,
+        "first_seen": "2026-12-26"
+      },
+      "source": "ADS-B (adsb.fi) + FAA registry",
+      "why_him": "public flight data; target the AIRCRAFT/owner (an org or its trust), records-based, never a person's travel",
+      "next_record": "FAA registry owner for the tail (registry.faa.gov) -- an owner-trust (Bank of Utah / Wilmington) hides the beneficiary; then watch for it to come back"
     },
     {
       "check": "sf_food_safety",
