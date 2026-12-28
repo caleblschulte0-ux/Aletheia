@@ -1,5 +1,23 @@
 {
-  "batches": {},
+  "batches": {
+    "2026-12-28": {
+      "duplicate": 0,
+      "employer_full": 0,
+      "minutes": 118,
+      "needs_account": 0,
+      "needs_answer": 9,
+      "not_realistic": 9,
+      "offered": 90,
+      "ready": 6,
+      "runs": 1,
+      "unfit_model": 3,
+      "unfit_sales": 6,
+      "unjudged": 2,
+      "unreachable": 13,
+      "unreachable_ApplyError": 13,
+      "weak_shot": 0
+    }
+  },
   "boards": {
     "ashby": 147,
     "bamboohr": 5,
@@ -20,18 +38,19 @@
   },
   "days": {
     "2026-12-28": {
-      "filled": 31,
-      "found": 47,
+      "filled": 32,
+      "found": 48,
       "interviews": 0,
       "rejections": 0,
       "replies": 0,
       "sent": 5
     }
   },
-  "generated_at": "2026-12-28T09:12:07Z",
+  "generated_at": "2026-12-28T09:43:21Z",
   "question_shapes": {
     "ashbyhq: checkbox: do you speak any of the _ languages to a fluent or": 1,
     "ashbyhq: number: desired base salary": 1,
+    "ashbyhq: radio: _ _ _ a hybrid work _ with days a week in": 1,
     "ashbyhq: radio: _ consent": 1,
     "ashbyhq: radio: _ you are _ please select the _ that _ you to": 2,
     "ashbyhq: radio: are you _ to any _ _": 1,
@@ -55,7 +74,6 @@
     "workable: field: _ _ _ _ _ _ _": 1,
     "workable: field: resume _": 7,
     "workable: radio: have you been convicted of a felony": 1,
-    "workable: text: please share your expected _ compensation in _": 1,
     "workable: text: this is a _ _ _ _ role please _ _ you": 1,
     "workable: textarea: have you worked with _ _ and _ _ which do you": 1,
     "workable: textarea: how do you _ _ _ with _ in your _": 1,
@@ -87,8 +105,8 @@
     }
   },
   "totals": {
-    "filled": 31,
-    "found": 47,
+    "filled": 32,
+    "found": 48,
     "interviews": 0,
     "rejections": 0,
     "replies": 0,
@@ -98,7 +116,7 @@
     "asked_about": {
       "address": 1,
       "background_check": 1,
-      "on_site": 2,
+      "on_site": 3,
       "other": 20,
       "pay": 2,
       "referral": 1
@@ -121,7 +139,7 @@
       "part-time": 3
     },
     "needs_account": 0,
-    "needs_answer": 23,
+    "needs_answer": 24,
     "oldest_days": 106,
     "to_send": 0
   },
