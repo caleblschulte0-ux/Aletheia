@@ -46,7 +46,7 @@
       "sent": 5
     }
   },
-  "generated_at": "2026-12-28T09:43:21Z",
+  "generated_at": "2026-12-28T10:14:35Z",
   "question_shapes": {
     "ashbyhq: checkbox: do you speak any of the _ languages to a fluent or": 1,
     "ashbyhq: number: desired base salary": 1,
@@ -69,15 +69,15 @@
     "recruitee: radio: do you have experience _ _ saas or _ _ _": 2,
     "recruitee: text: _ you are comfortable _ _ _ you to _ us a": 1,
     "recruitee: text: what is your _ _ for this role": 1,
-    "workable: field: _": 2,
+    "workable: field: _": 6,
+    "workable: field: _ _ _ _ _": 1,
     "workable: field: _ _ _ _ _ _": 2,
     "workable: field: _ _ _ _ _ _ _": 1,
+    "workable: field: _ _ _ _ _ _ _ the _ _": 1,
+    "workable: field: _ _ _ company _ _ _ _ _": 1,
+    "workable: field: open to all": 1,
     "workable: field: resume _": 7,
-    "workable: radio: have you been convicted of a felony": 1,
-    "workable: text: this is a _ _ _ _ role please _ _ you": 1,
-    "workable: textarea: have you worked with _ _ and _ _ which do you": 1,
-    "workable: textarea: how do you _ _ _ with _ in your _": 1,
-    "workable: textarea: what _ your _ _ quota for _ _ and how _": 1
+    "workable: field: us": 1
   },
   "sent_all_time": 374,
   "sent_by_system": {
