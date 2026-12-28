@@ -50,7 +50,7 @@
       "sent": 7
     }
   },
-  "generated_at": "2026-12-28T19:01:00Z",
+  "generated_at": "2026-12-28T19:33:31Z",
   "question_shapes": {
     "ashbyhq: number: desired base salary": 1,
     "ashbyhq: radio: _ _ _ a hybrid work _ with days a week in": 1,
@@ -60,10 +60,15 @@
     "recruitee: radio: do you have experience _ _ saas or _ _ _": 2,
     "recruitee: text: _ you are comfortable _ _ _ you to _ us a": 1,
     "recruitee: text: what is your _ _ for this role": 1,
-    "workable: field: _": 2,
+    "workable: field: _": 6,
     "workable: field: _ _ _ _": 1,
-    "workable: field: _ _ _ _ _": 2,
+    "workable: field: _ _ _ _ _": 1,
+    "workable: field: _ _ _ _ _ _": 2,
+    "workable: field: _ _ _ _ _ _ _ the _ _": 1,
+    "workable: field: _ _ _ company _ _ _ _ _": 1,
+    "workable: field: open to all": 1,
     "workable: field: resume _": 9,
+    "workable: field: us": 1,
     "workable: radio: have you been convicted of a felony": 1,
     "workable: text: please describe your experience working with _ _ _ what _ of": 1,
     "workable: text: the salary range for this role is _ per _ are you": 1,
