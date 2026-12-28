@@ -1,11 +1,11 @@
 {
   "batches": {},
   "boards": {
-    "ashby": 148,
+    "ashby": 147,
     "bamboohr": 5,
-    "greenhouse": 103,
-    "lever": 83,
-    "recruitee": 7,
+    "greenhouse": 101,
+    "lever": 81,
+    "recruitee": 6,
     "smartrecruiters": 39,
     "workable": 10
   },
@@ -13,20 +13,21 @@
     "days": 3,
     "why": {
       "gone_on_lever": 3,
-      "left_questions": 2
+      "left_questions": 2,
+      "not_a_form_asks_nothing_on_smartrecruiters": 1
     }
   },
   "days": {
     "2026-12-28": {
-      "filled": 18,
-      "found": 21,
+      "filled": 20,
+      "found": 24,
       "interviews": 0,
       "rejections": 0,
       "replies": 0,
       "sent": 0
     }
   },
-  "generated_at": "2026-12-28T07:35:38Z",
+  "generated_at": "2026-12-28T08:10:39Z",
   "question_shapes": {
     "ashbyhq: textarea: are you _ _ _ please _ the language _ and proficiency": 2,
     "lever: field: date": 1,
@@ -59,8 +60,8 @@
     }
   },
   "totals": {
-    "filled": 18,
-    "found": 21,
+    "filled": 20,
+    "found": 24,
     "interviews": 0,
     "rejections": 0,
     "replies": 0,
@@ -74,7 +75,8 @@
     },
     "closed": {
       "gone_on_lever": 3,
-      "left_questions": 2
+      "left_questions": 2,
+      "not_a_form_asks_nothing_on_smartrecruiters": 1
     },
     "failed": 25,
     "failed_because": {
@@ -90,7 +92,7 @@
     "needs_account": 0,
     "needs_answer": 16,
     "oldest_days": 106,
-    "to_send": 0
+    "to_send": 2
   },
   "window_days": 30
 }
