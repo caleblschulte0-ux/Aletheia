@@ -18,15 +18,15 @@
   },
   "days": {
     "2026-12-28": {
-      "filled": 17,
-      "found": 20,
+      "filled": 18,
+      "found": 21,
       "interviews": 0,
       "rejections": 0,
       "replies": 0,
       "sent": 0
     }
   },
-  "generated_at": "2026-12-28T07:05:32Z",
+  "generated_at": "2026-12-28T07:35:38Z",
   "question_shapes": {
     "ashbyhq: textarea: are you _ _ _ please _ the language _ and proficiency": 2,
     "lever: field: date": 1,
@@ -36,10 +36,10 @@
     "recruitee: radio: do you have experience _ _ saas or _ _ _": 2,
     "recruitee: text: _ you are comfortable _ _ _ you to _ us a": 1,
     "recruitee: text: what is your _ _ for this role": 1,
-    "workable: field: _": 1,
-    "workable: field: _ _ _ _ _": 1,
+    "workable: field: _": 2,
     "workable: field: _ _ _ _ _ _": 2,
-    "workable: field: resume _": 6,
+    "workable: field: _ _ _ _ _ _ _": 1,
+    "workable: field: resume _": 7,
     "workable: radio: have you been convicted of a felony": 1
   },
   "sent_all_time": 369,
@@ -59,8 +59,8 @@
     }
   },
   "totals": {
-    "filled": 17,
-    "found": 20,
+    "filled": 18,
+    "found": 21,
     "interviews": 0,
     "rejections": 0,
     "replies": 0,
@@ -76,9 +76,9 @@
       "gone_on_lever": 3,
       "left_questions": 2
     },
-    "failed": 24,
+    "failed": 25,
     "failed_because": {
-      "ApplyError": 16,
+      "ApplyError": 17,
       "TargetClosedError": 3,
       "browser_spending": 2,
       "submit_would_not_click": 3
@@ -90,7 +90,7 @@
     "needs_account": 0,
     "needs_answer": 16,
     "oldest_days": 106,
-    "to_send": 1
+    "to_send": 0
   },
   "window_days": 30
 }
