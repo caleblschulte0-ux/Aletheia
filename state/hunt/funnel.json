@@ -13,30 +13,39 @@
     "days": 3,
     "why": {
       "gone_on_lever": 3,
+      "left_captcha": 1,
       "left_questions": 2,
-      "not_a_form_asks_nothing_on_smartrecruiters": 8
+      "not_a_form_asks_nothing_on_smartrecruiters": 12
     }
   },
   "days": {
     "2026-12-28": {
-      "filled": 25,
-      "found": 36,
+      "filled": 31,
+      "found": 47,
       "interviews": 0,
       "rejections": 0,
       "replies": 0,
-      "sent": 3
+      "sent": 5
     }
   },
-  "generated_at": "2026-12-28T08:41:05Z",
+  "generated_at": "2026-12-28T09:12:07Z",
   "question_shapes": {
+    "ashbyhq: checkbox: do you speak any of the _ languages to a fluent or": 1,
     "ashbyhq: number: desired base salary": 1,
+    "ashbyhq: radio: _ consent": 1,
+    "ashbyhq: radio: _ you are _ please select the _ that _ you to": 2,
+    "ashbyhq: radio: are you _ to any _ _": 1,
+    "ashbyhq: radio: are you able and willing to work _": 2,
+    "ashbyhq: radio: do you consent to _ _ _ _ _ _ your _": 1,
+    "ashbyhq: radio: have you _ this role with any employee of _": 1,
+    "ashbyhq: text: _ _": 1,
     "ashbyhq: text: how _ you hear about us": 1,
+    "ashbyhq: text: what is the first _ of your address": 1,
     "ashbyhq: textarea: are you _ _ _ please _ the language _ and proficiency": 2,
+    "ashbyhq: textarea: what _ do you _ that you _ would _ _ account": 1,
     "lever: field: date": 1,
     "lever: field: name": 1,
-    "lever: radio: do you reside in one of the _ states _ _ _": 1,
-    "lever: textarea: _ _ please _ _ name _": 1,
-    "recruitee: checkbox: what is your preferred work _": 1,
+    "lever: text: _ _": 1,
     "recruitee: radio: are you _ _ in or _ _ or willing to commute": 2,
     "recruitee: radio: do you have experience _ _ saas or _ _ _": 2,
     "recruitee: text: _ you are comfortable _ _ _ you to _ us a": 1,
@@ -46,17 +55,22 @@
     "workable: field: _ _ _ _ _ _ _": 1,
     "workable: field: resume _": 7,
     "workable: radio: have you been convicted of a felony": 1,
+    "workable: text: please share your expected _ compensation in _": 1,
+    "workable: text: this is a _ _ _ _ role please _ _ you": 1,
     "workable: textarea: have you worked with _ _ and _ _ which do you": 1,
     "workable: textarea: how do you _ _ _ with _ in your _": 1,
     "workable: textarea: what _ your _ _ quota for _ _ and how _": 1
   },
-  "sent_all_time": 372,
+  "sent_all_time": 374,
   "sent_by_system": {
-    "ashbyhq": 2,
+    "ashbyhq": 4,
     "lever": 1
   },
   "stop_shapes": {},
   "stuck_at": {
+    "captcha": {
+      "nothing_to_press_on_captcha/filled": 1
+    },
     "questions": {
       "nothing_to_press_on_account_signup/observed": 2
     }
@@ -64,31 +78,36 @@
   "stuck_recently": {
     "days": 3,
     "where": {
+      "captcha": {
+        "nothing_to_press_on_captcha/filled": 1
+      },
       "questions": {
         "nothing_to_press_on_account_signup/observed": 2
       }
     }
   },
   "totals": {
-    "filled": 25,
-    "found": 36,
+    "filled": 31,
+    "found": 47,
     "interviews": 0,
     "rejections": 0,
     "replies": 0,
-    "sent": 3
+    "sent": 5
   },
   "waiting": {
     "asked_about": {
+      "address": 1,
       "background_check": 1,
       "on_site": 2,
-      "other": 17,
-      "pay": 1,
+      "other": 20,
+      "pay": 2,
       "referral": 1
     },
     "closed": {
       "gone_on_lever": 3,
+      "left_captcha": 1,
       "left_questions": 2,
-      "not_a_form_asks_nothing_on_smartrecruiters": 8
+      "not_a_form_asks_nothing_on_smartrecruiters": 12
     },
     "failed": 25,
     "failed_because": {
@@ -98,11 +117,11 @@
       "submit_would_not_click": 3
     },
     "his_ok": {
-      "judged-locally": 5,
+      "judged-locally": 6,
       "part-time": 3
     },
     "needs_account": 0,
-    "needs_answer": 20,
+    "needs_answer": 23,
     "oldest_days": 106,
     "to_send": 0
   },
