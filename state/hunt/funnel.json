@@ -14,24 +14,28 @@
     "why": {
       "gone_on_lever": 3,
       "left_questions": 2,
-      "not_a_form_asks_nothing_on_smartrecruiters": 1
+      "not_a_form_asks_nothing_on_smartrecruiters": 8
     }
   },
   "days": {
     "2026-12-28": {
-      "filled": 20,
-      "found": 24,
+      "filled": 25,
+      "found": 36,
       "interviews": 0,
       "rejections": 0,
       "replies": 0,
-      "sent": 0
+      "sent": 3
     }
   },
-  "generated_at": "2026-12-28T08:10:39Z",
+  "generated_at": "2026-12-28T08:41:05Z",
   "question_shapes": {
+    "ashbyhq: number: desired base salary": 1,
+    "ashbyhq: text: how _ you hear about us": 1,
     "ashbyhq: textarea: are you _ _ _ please _ the language _ and proficiency": 2,
     "lever: field: date": 1,
     "lever: field: name": 1,
+    "lever: radio: do you reside in one of the _ states _ _ _": 1,
+    "lever: textarea: _ _ please _ _ name _": 1,
     "recruitee: checkbox: what is your preferred work _": 1,
     "recruitee: radio: are you _ _ in or _ _ or willing to commute": 2,
     "recruitee: radio: do you have experience _ _ saas or _ _ _": 2,
@@ -41,10 +45,16 @@
     "workable: field: _ _ _ _ _ _": 2,
     "workable: field: _ _ _ _ _ _ _": 1,
     "workable: field: resume _": 7,
-    "workable: radio: have you been convicted of a felony": 1
+    "workable: radio: have you been convicted of a felony": 1,
+    "workable: textarea: have you worked with _ _ and _ _ which do you": 1,
+    "workable: textarea: how do you _ _ _ with _ in your _": 1,
+    "workable: textarea: what _ your _ _ quota for _ _ and how _": 1
   },
-  "sent_all_time": 369,
-  "sent_by_system": {},
+  "sent_all_time": 372,
+  "sent_by_system": {
+    "ashbyhq": 2,
+    "lever": 1
+  },
   "stop_shapes": {},
   "stuck_at": {
     "questions": {
@@ -60,23 +70,25 @@
     }
   },
   "totals": {
-    "filled": 20,
-    "found": 24,
+    "filled": 25,
+    "found": 36,
     "interviews": 0,
     "rejections": 0,
     "replies": 0,
-    "sent": 0
+    "sent": 3
   },
   "waiting": {
     "asked_about": {
       "background_check": 1,
       "on_site": 2,
-      "other": 15
+      "other": 17,
+      "pay": 1,
+      "referral": 1
     },
     "closed": {
       "gone_on_lever": 3,
       "left_questions": 2,
-      "not_a_form_asks_nothing_on_smartrecruiters": 1
+      "not_a_form_asks_nothing_on_smartrecruiters": 8
     },
     "failed": 25,
     "failed_because": {
@@ -90,9 +102,9 @@
       "part-time": 3
     },
     "needs_account": 0,
-    "needs_answer": 16,
+    "needs_answer": 20,
     "oldest_days": 106,
-    "to_send": 2
+    "to_send": 0
   },
   "window_days": 30
 }
