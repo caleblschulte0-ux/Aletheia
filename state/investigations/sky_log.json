@@ -426,6 +426,13 @@
     "owner_operator": "LEGACY AVIATION LLC",
     "type": "P28A"
   },
+  "N543AX": {
+    "count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "owner_operator": "ALPINE AVIATION INC",
+    "type": "B190"
+  },
   "N560JD": {
     "count": 1,
     "first_seen": "2026-11-28",
