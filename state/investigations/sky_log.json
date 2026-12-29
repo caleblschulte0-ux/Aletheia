@@ -566,6 +566,13 @@
     "owner_operator": "FORD GT HOLDINGS LLC, 186 HOLDINGS LLC",
     "type": "PC12"
   },
+  "N811MV": {
+    "count": 1,
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "owner_operator": "VANDERLOO MATTHEW M",
+    "type": "RS21"
+  },
   "N8186U": {
     "count": 1,
     "first_seen": "2026-11-10",
@@ -609,9 +616,9 @@
     "type": "P28A"
   },
   "N863SP": {
-    "count": 2,
+    "count": 3,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-29",
     "owner_operator": "LEGACY AVIATION LLC",
     "type": "C172"
   },
