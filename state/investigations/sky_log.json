@@ -350,9 +350,9 @@
     "type": "C441"
   },
   "N4575X": {
-    "count": 2,
+    "count": 3,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-29",
     "owner_operator": "PAR MAR BLUFFS LLC",
     "type": "P28A"
   },
@@ -691,6 +691,13 @@
     "last_seen": "2026-12-23",
     "owner_operator": "AIRBUS HELICOPTERS INC",
     "type": "EC45"
+  },
+  "N92479": {
+    "count": 1,
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "owner_operator": "HILL TOP AVIATION LLC",
+    "type": "C182"
   },
   "N93777": {
     "count": 1,
