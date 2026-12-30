@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:56:01Z",
+  "generated_at": "2026-12-30T17:12:26Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,13 +30,13 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 2,
+      "rows_scanned": 31,
       "flagged": 0
     },
     {
       "check": "sf_food_safety",
       "ok": true,
-      "rows_scanned": 436,
+      "rows_scanned": 443,
       "flagged": 4
     }
   ],
@@ -1000,7 +1000,7 @@
       "check": "sf_food_safety",
       "kind": "anomaly",
       "subject": "HOOK AND LADDER",
-      "summary": "HOOK AND LADDER (323 S WHITEWOOD CIR): 6 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 3x -- a recurring, uncorrected hazard",
+      "summary": "HOOK AND LADDER (323 S WHITEWOOD CIR): 6 critical food-safety violations across 2 inspections, including 'HANDWASHING LAVATORIES AND SUPPLIES' cited 4x -- a recurring, uncorrected hazard",
       "evidence": {
         "site_no": 4994,
         "address": "323 S WHITEWOOD CIR",
@@ -1008,13 +1008,13 @@
         "critical_violations": 6,
         "inspections": 2,
         "recent_scores": [
-          84.0,
-          90.0
+          91.0,
+          84.0
         ],
         "recurring_critical_codes": [
           {
             "code": "37",
-            "times": 3
+            "times": 4
           }
         ],
         "worst_hazard": "HANDWASHING LAVATORIES AND SUPPLIES"
