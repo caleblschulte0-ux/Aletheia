@@ -1,34 +1,34 @@
 # Fleet briefing
 
-Generated 2026-12-31T06:41:20Z from fleet registry rev 7 via GitHubSource.
+Generated 2026-12-31T19:56:49Z from fleet registry rev 7 via GitHubSource.
 
 ## 🟢 `Aletheia` — hub (active)
 
 The fleet's single pane of truth: registry, pulse collector, interface, ChatGPT suggestion inbox.
 
-Last commit `48d973ad08ec` at 2026-12-30T23:51:17Z: investigate: 2026-12-30T23:51Z
+Last commit `4c2020c877b3` at 2026-12-31T18:20:57Z: brief: 2026-12-31
 
 Watched workflows:
-- `pulse.yml`: success at 2026-12-30T19:40:29Z
+- `pulse.yml`: success at 2026-12-31T06:41:44Z
 - `ci.yml`: success at 2026-11-11T04:54:54Z
 
 ## 🔴 `Shorts-pipeline` — youtube-automation (active)
 
 Multi-channel automated YouTube pipeline (trending, explainer, curiosity, third) with Claude brains, a fail-closed showrunner gate, and a daily ChatGPT media/authoring exchange.
 
-Last commit `7e9d9fac1b83` at 2026-12-31T05:48:04Z: claim: mailbox verdicts 2026-12-31T05:48Z [skip ci]
+Last commit `cb2e9ff926ad` at 2026-12-31T19:48:34Z: watchdog: chatgpt task verdicts 20261231 [skip ci]
 
 Vitals — trending posted: 709 · explainer posted: 440 · third posted: unreadable (ValueError: state/third_posted_log.json is not a base64-encoded file) · curiosity posted: 1
 
 Watched workflows:
-- `daily.yml`: cancelled at 2026-12-30T12:15:51Z
-- `exchange_phase_a.yml`: success at 2026-12-30T17:16:52Z
-- `exchange_phase_b.yml`: success at 2026-12-30T20:50:06Z
-- `story_forge.yml`: success at 2026-12-31T05:46:33Z
-- `third.yml`: failure at 2026-12-31T01:39:40Z
-- `explainer.yml`: success at 2026-12-30T22:45:26Z
+- `daily.yml`: success at 2026-12-31T12:36:28Z
+- `exchange_phase_a.yml`: success at 2026-12-31T17:29:44Z
+- `exchange_phase_b.yml`: success at 2026-12-31T14:46:41Z
+- `story_forge.yml`: success at 2026-12-31T17:46:02Z
+- `third.yml`: failure at 2026-12-31T18:38:55Z
+- `explainer.yml`: success at 2026-12-31T17:31:05Z
 - `retro.yml`: success at 2026-12-31T06:30:12Z
-- `doctor.yml`: success at 2026-12-31T05:31:27Z
+- `doctor.yml`: success at 2026-12-31T13:00:49Z
 
 ## 🟢 `schwab-trader` — trading-bot (active)
 
@@ -66,7 +66,7 @@ Last commit `41ea84afb060` at 2026-06-03T15:08:19Z: Initial commit
 
 - **Barkly** (`Money_Machine` @ `claude/barkley-mvp-mobile-qbegtj`, low risk): 0/8 steps; last human or builder commit 2026-09-23T14:39:43Z; next step 1 (thea): Get Barkly CI green on the project branch: its 'Production dependency audit' step fails on every push
 - **Holdco platform** (`Money_Machine` @ `claude/ai-holdco-master-playbook-i5q80w`, low risk): 0/5 steps; last human or builder commit 2026-08-06T02:51:23Z; next step 1 (caleb): Pick the one offer to test first and write it as one sentence in docs/NEXT_OFFER.md on the holdco branch (or tell any Claude session to)
-- **Instagram Auto Post Setup** (`Aletheia` @ `live`, high risk): 0/4 steps; last human or builder commit 2026-12-30T23:51:17Z; next step 1 (caleb): Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business.
+- **Instagram Auto Post Setup** (`Aletheia` @ `live`, high risk): 0/4 steps; last human or builder commit 2026-12-31T18:20:57Z; next step 1 (caleb): Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business.
 - **Open Range demo films** (`Money_Machine` @ `claude/open-range-promo-video-4n7k7o`, low risk): 0/4 steps; last human or builder commit 2026-09-23T12:07:14Z; next step 1 (thea): Write a one-page status of the five-film slate in handoff/STATUS.md: which films are delivered, where each master and contact sheet lives, and what is still open
 - **Schwab trader** (`schwab-trader` @ `main`, high risk): 0/5 steps; last human or builder commit never; next step 1 (caleb): Answer the sell approval waiting since June 26 (schwab-trader issue #5): comment approve, hold, or close it
 
