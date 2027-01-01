@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:56:49Z",
+  "generated_at": "2027-01-01T07:08:22Z",
   "fleet_revision": 7,
   "owner": "caleblschulte0-ux",
   "source": "GitHubSource",
@@ -10,6 +10,16 @@
       "status": "active",
       "summary": "The fleet's single pane of truth: registry, pulse collector, interface, ChatGPT suggestion inbox.",
       "commits": [
+        {
+          "sha": "d6b3f531ecda",
+          "date": "2026-12-31T23:47:50Z",
+          "message": "investigate: 2026-12-31T23:47Z"
+        },
+        {
+          "sha": "0396d52eeeca",
+          "date": "2026-12-31T19:57:18Z",
+          "message": "pulse: 2026-12-31T19:57Z"
+        },
         {
           "sha": "4c2020c877b3",
           "date": "2026-12-31T18:20:57Z",
@@ -24,30 +34,20 @@
           "sha": "fa86d80afb60",
           "date": "2026-12-31T06:58:20Z",
           "message": "investigate: 2026-12-31T06:58Z"
-        },
-        {
-          "sha": "364227da9dcc",
-          "date": "2026-12-31T06:41:39Z",
-          "message": "pulse: 2026-12-31T06:41Z"
-        },
-        {
-          "sha": "48d973ad08ec",
-          "date": "2026-12-30T23:51:17Z",
-          "message": "investigate: 2026-12-30T23:51Z"
         }
       ],
       "commit": {
-        "sha": "4c2020c877b3",
-        "date": "2026-12-31T18:20:57Z",
-        "message": "brief: 2026-12-31"
+        "sha": "d6b3f531ecda",
+        "date": "2026-12-31T23:47:50Z",
+        "message": "investigate: 2026-12-31T23:47Z"
       },
       "vitals": [],
       "workflows": {
         "pulse.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-31T06:41:44Z",
-          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/52917611439"
+          "updated_at": "2026-12-31T19:57:23Z",
+          "url": "https://github.com/caleblschulte0-ux/Aletheia/actions/runs/53029178645"
         },
         "ci.yml": {
           "status": "completed",
@@ -59,7 +59,7 @@
       "state_files": {
         "state/pulse/latest.json": {
           "exists": true,
-          "bytes": 20922
+          "bytes": 20770
         }
       },
       "health": "green"
@@ -71,35 +71,35 @@
       "summary": "Multi-channel automated YouTube pipeline (trending, explainer, curiosity, third) with Claude brains, a fail-closed showrunner gate, and a daily ChatGPT media/authoring exchange.",
       "commits": [
         {
-          "sha": "cb2e9ff926ad",
-          "date": "2026-12-31T19:48:34Z",
-          "message": "watchdog: chatgpt task verdicts 20261231 [skip ci]"
+          "sha": "d0603cd6dca2",
+          "date": "2027-01-01T06:48:03Z",
+          "message": "claim: mailbox verdicts 2027-01-01T06:48Z [skip ci]"
         },
         {
-          "sha": "ca2148815572",
-          "date": "2026-12-31T19:48:15Z",
-          "message": "claim: mailbox verdicts 2026-12-31T19:48Z [skip ci]"
+          "sha": "16d299dade56",
+          "date": "2027-01-01T05:47:45Z",
+          "message": "claim: mailbox verdicts 2027-01-01T05:47Z [skip ci]"
         },
         {
-          "sha": "61ac7d24196e",
-          "date": "2026-12-31T19:40:31Z",
-          "message": "third: checkpoint posted log (claim upload slot) [skip ci]"
+          "sha": "766a9e896c0c",
+          "date": "2027-01-01T05:30:57Z",
+          "message": "doctor: evidence pack + backlog 2027-01-01 [skip ci]"
         },
         {
-          "sha": "dba28dcff13b",
-          "date": "2026-12-31T18:47:52Z",
-          "message": "claim: mailbox verdicts 2026-12-31T18:47Z [skip ci]"
+          "sha": "35cdb0dcb1ae",
+          "date": "2027-01-01T04:47:52Z",
+          "message": "claim: mailbox verdicts 2027-01-01T04:47Z [skip ci]"
         },
         {
-          "sha": "6048a0ed9830",
-          "date": "2026-12-31T18:38:49Z",
-          "message": "third: analytics [skip ci]"
+          "sha": "f77d20d57207",
+          "date": "2027-01-01T03:51:47Z",
+          "message": "sports: 2027-01-01 posted log + verdicts [skip ci]"
         }
       ],
       "commit": {
-        "sha": "cb2e9ff926ad",
-        "date": "2026-12-31T19:48:34Z",
-        "message": "watchdog: chatgpt task verdicts 20261231 [skip ci]"
+        "sha": "d0603cd6dca2",
+        "date": "2027-01-01T06:48:03Z",
+        "message": "claim: mailbox verdicts 2027-01-01T06:48Z [skip ci]"
       },
       "vitals": [
         {
@@ -135,39 +135,39 @@
         "exchange_phase_b.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-31T14:46:41Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/52984427935"
+          "updated_at": "2026-12-31T20:58:29Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/53037242860"
         },
         "story_forge.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-31T17:46:02Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/53010988346"
+          "updated_at": "2027-01-01T05:45:57Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/53096325574"
         },
         "third.yml": {
           "status": "completed",
           "conclusion": "failure",
-          "updated_at": "2026-12-31T18:38:55Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/53018117239",
+          "updated_at": "2027-01-01T01:38:59Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/53062191887",
           "said": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830, actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-py"
         },
         "explainer.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-31T17:31:05Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/53008837586"
+          "updated_at": "2026-12-31T22:38:18Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/53049697737"
         },
         "retro.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-31T06:30:12Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/52916187548"
+          "updated_at": "2027-01-01T06:59:46Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/53103909571"
         },
         "doctor.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-31T13:00:49Z",
-          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/52969110214"
+          "updated_at": "2027-01-01T05:31:01Z",
+          "url": "https://github.com/caleblschulte0-ux/Shorts-pipeline/actions/runs/53094824114"
         }
       },
       "state_files": {
@@ -181,7 +181,7 @@
         },
         "state/third_posted_log.json": {
           "exists": true,
-          "bytes": 1416788
+          "bytes": 1425645
         },
         "state/curiosity_posted_log.json": {
           "exists": true,
@@ -205,6 +205,16 @@
       "summary": "Guardrailed paper-trading system. The SELL brain and executor watchdog are active; the subscription-backed BUY brain and trade executor are intentionally paused until the operator resumes them.",
       "commits": [
         {
+          "sha": "57fd7c661980",
+          "date": "2027-01-01T01:39:34Z",
+          "message": "bot: daily snapshot [skip ci]"
+        },
+        {
+          "sha": "d50d25b77b10",
+          "date": "2026-12-31T20:31:16Z",
+          "message": "bot: daily snapshot [skip ci]"
+        },
+        {
           "sha": "21d0b46271f4",
           "date": "2026-12-31T01:01:32Z",
           "message": "bot: daily snapshot [skip ci]"
@@ -218,21 +228,11 @@
           "sha": "e7b4dca51dfa",
           "date": "2026-12-30T01:39:35Z",
           "message": "bot: daily snapshot [skip ci]"
-        },
-        {
-          "sha": "925184a696dc",
-          "date": "2026-12-29T20:45:53Z",
-          "message": "bot: daily snapshot [skip ci]"
-        },
-        {
-          "sha": "a1b4c1975fa7",
-          "date": "2026-12-28T23:20:29Z",
-          "message": "bot: daily snapshot [skip ci]"
         }
       ],
       "commit": {
-        "sha": "21d0b46271f4",
-        "date": "2026-12-31T01:01:32Z",
+        "sha": "57fd7c661980",
+        "date": "2027-01-01T01:39:34Z",
         "message": "bot: daily snapshot [skip ci]"
       },
       "vitals": [],
@@ -253,26 +253,26 @@
         "watchdog.yml": {
           "status": "completed",
           "conclusion": "success",
-          "updated_at": "2026-12-31T01:50:23Z",
-          "url": "https://github.com/caleblschulte0-ux/schwab-trader/actions/runs/52881641544"
+          "updated_at": "2027-01-01T01:59:14Z",
+          "url": "https://github.com/caleblschulte0-ux/schwab-trader/actions/runs/53072673730"
         }
       },
       "state_files": {
         "signals/holdings.json": {
           "exists": true,
-          "bytes": 2114
+          "bytes": 1896
         },
         "signals/sim_account.json": {
           "exists": true,
-          "bytes": 24621
+          "bytes": 25836
         },
         "signals/performance.json": {
           "exists": true,
-          "bytes": 4712
+          "bytes": 4639
         },
         "reports/track_record.md": {
           "exists": true,
-          "bytes": 5507
+          "bytes": 5501
         }
       },
       "health": "green"
@@ -403,7 +403,7 @@
           "text": "Bring the platform up to date and confirm pnpm test, typecheck and build still pass (last verified 2026-08-06)"
         },
         "last_progress_at": "2026-08-06T02:51:23Z",
-        "days_quiet": 147,
+        "days_quiet": 148,
         "commits_7d": 0,
         "open_prs": [
           {
@@ -435,7 +435,7 @@
           "text": "Switch the Instagram account to a professional account. This is first, and everything else fails without it: the Meta app cannot see a personal account. In the Instagram app: your profile -> the three-line menu -> Settings and privacy -> Account type and tools -> Switch to professional account -> Business."
         },
         "hers": null,
-        "last_progress_at": "2026-12-31T18:20:57Z",
+        "last_progress_at": "2026-12-31T23:47:50Z",
         "days_quiet": 0,
         "commits_7d": 30,
         "open_prs": [
@@ -521,7 +521,7 @@
           "text": "Make the watchdog say which of the two likely causes a stall is (no trigger runs at all, or runs that fail) so the next stall names itself"
         },
         "last_progress_at": null,
-        "days_quiet": 20,
+        "days_quiet": 19,
         "quiet_at_least": true,
         "commits_7d": 0,
         "open_prs": [
