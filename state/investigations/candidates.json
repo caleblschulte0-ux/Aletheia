@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:38:17Z",
+  "generated_at": "2027-01-01T23:55:40Z",
   "city": "SIOUX FALLS, SD",
   "checks": [
     {
@@ -30,7 +30,7 @@
     {
       "check": "sky_watch",
       "ok": true,
-      "rows_scanned": 17,
+      "rows_scanned": 13,
       "flagged": 0
     },
     {
